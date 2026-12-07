@@ -1,0 +1,105 @@
+{
+ "repo": "allenai_WildBench",
+ "n_files_flagged": 2,
+ "counts": {
+  "regex_extract": 4,
+  "json_loads": 2,
+  "prefix": 8,
+  "response_format": 1,
+  "choice_letter": 1
+ },
+ "files": [
+  {
+   "path": "src/eval.py",
+   "n_hits": 15,
+   "hits": [
+    {
+     "line": 78,
+     "kind": "regex_extract",
+     "text": "match = re.search(pattern, json_string)"
+    },
+    {
+     "line": 84,
+     "kind": "regex_extract",
+     "text": "match = re.search(pattern, json_string, re.DOTALL)"
+    },
+    {
+     "line": 90,
+     "kind": "regex_extract",
+     "text": "match = re.search(pattern, json_string)"
+    },
+    {
+     "line": 96,
+     "kind": "regex_extract",
+     "text": "match = re.search(pattern, json_string)"
+    },
+    {
+     "line": 109,
+     "kind": "json_loads",
+     "text": "parsed_result = json.loads(result_str)"
+    },
+    {
+     "line": 123,
+     "kind": "prefix",
+     "text": "if gpt_model_name.startswith(\"gpt\"):"
+    },
+    {
+     "line": 127,
+     "kind": "prefix",
+     "text": "if gpt_model_name.startswith(\"gpt-4-\"): # gpt-4-turbo series"
+    },
+    {
+     "line": 130,
+     "kind": "prefix",
+     "text": "elif gpt_model_name.startswith(\"gpt-4o\"): # gpt-4-turbo series"
+    },
+    {
+     "line": 139,
+     "kind": "prefix",
+     "text": "elif gpt_model_name.startswith(\"claude-3-opus\"):"
+    },
+    {
+     "line": 142,
+     "kind": "prefix",
+     "text": "elif gpt_model_name.startswith(\"claude-3-sonnet\"):"
+    },
+    {
+     "line": 145,
+     "kind": "prefix",
+     "text": "elif gpt_model_name.startswith(\"claude-3-haiku\"):"
+    },
+    {
+     "line": 180,
+     "kind": "response_format",
+     "text": "batch_item[\"body\"] = {\"model\": args.model, \"temperature\": args.temperature, \"max_tokens\": args.max_tokens, \"response_format\": {\"type\": \"json_object\"}}"
+    },
+    {
+     "line": 261,
+     "kind": "choice_letter",
+     "text": "#     # if r[\"choice\"] in [\"A\", \"B\"]:"
+    },
+    {
+     "line": 421,
+     "kind": "prefix",
+     "text": "elif args.model.startswith(\"gpt\"):"
+    },
+    {
+     "line": 429,
+     "kind": "prefix",
+     "text": "elif args.action.startswith(\"eval\"):"
+    }
+   ]
+  },
+  {
+   "path": "src/openai_batch_eval/batch_results_format.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 45,
+     "kind": "json_loads",
+     "text": "eval_output_parsed = json.loads(eval_output)"
+    }
+   ]
+  }
+ ]
+}

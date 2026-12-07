@@ -1,0 +1,147 @@
+{
+ "repo": "lm-sys_FastChat",
+ "n_files_flagged": 4,
+ "counts": {
+  "json_loads": 7,
+  "prefix": 5,
+  "regex_extract": 4,
+  "choice_letter": 4,
+  "substring_verdict": 2
+ },
+ "files": [
+  {
+   "path": "fastchat/llm_judge/common.py",
+   "n_hits": 15,
+   "hits": [
+    {
+     "line": 94,
+     "kind": "json_loads",
+     "text": "questions.append(json.loads(line))"
+    },
+    {
+     "line": 114,
+     "kind": "json_loads",
+     "text": "line = json.loads(line)"
+    },
+    {
+     "line": 130,
+     "kind": "json_loads",
+     "text": "line = json.loads(line)"
+    },
+    {
+     "line": 176,
+     "kind": "regex_extract",
+     "text": "match = re.search(one_score_pattern, judgment)"
+    },
+    {
+     "line": 178,
+     "kind": "regex_extract",
+     "text": "match = re.search(one_score_pattern_backup, judgment)"
+    },
+    {
+     "line": 284,
+     "kind": "choice_letter",
+     "text": "winner = \"A\""
+    },
+    {
+     "line": 286,
+     "kind": "choice_letter",
+     "text": "winner = \"B\""
+    },
+    {
+     "line": 292,
+     "kind": "regex_extract",
+     "text": "match = re.search(two_score_pattern, judgment)"
+    },
+    {
+     "line": 294,
+     "kind": "regex_extract",
+     "text": "match = re.search(two_score_pattern_backup, judgment)"
+    },
+    {
+     "line": 300,
+     "kind": "choice_letter",
+     "text": "winner = \"A\""
+    },
+    {
+     "line": 302,
+     "kind": "choice_letter",
+     "text": "winner = \"B\""
+    },
+    {
+     "line": 555,
+     "kind": "json_loads",
+     "text": "obj = json.loads(line)"
+    },
+    {
+     "line": 559,
+     "kind": "substring_verdict",
+     "text": "if judge not in judge_dict:"
+    },
+    {
+     "line": 598,
+     "kind": "json_loads",
+     "text": "obj = json.loads(line)"
+    },
+    {
+     "line": 602,
+     "kind": "substring_verdict",
+     "text": "if judge not in judge_dict:"
+    }
+   ]
+  },
+  {
+   "path": "fastchat/llm_judge/compute_agreement.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 16,
+     "kind": "prefix",
+     "text": "if isinstance(judge, list) and judge[0] == \"gpt-4\" and judge[1].startswith(\"pair\"):"
+    },
+    {
+     "line": 18,
+     "kind": "prefix",
+     "text": "if judge.startswith(\"expert\"):"
+    },
+    {
+     "line": 20,
+     "kind": "prefix",
+     "text": "if judge.startswith(\"author\"):"
+    },
+    {
+     "line": 68,
+     "kind": "prefix",
+     "text": "if judge1.startswith(\"gpt4\") and judge2 == \"human\":"
+    }
+   ]
+  },
+  {
+   "path": "fastchat/llm_judge/gen_model_answer.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 169,
+     "kind": "prefix",
+     "text": "if conv.name == \"xgen\" and output.startswith(\"Assistant:\"):"
+    },
+    {
+     "line": 198,
+     "kind": "json_loads",
+     "text": "qid = json.loads(l)[\"question_id\"]"
+    }
+   ]
+  },
+  {
+   "path": "fastchat/llm_judge/clean_judgment.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 55,
+     "kind": "json_loads",
+     "text": "obj = json.loads(line)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1248 @@
+{
+ "Arena-OSS_arena-hard-auto.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "def get_score(judgment, patterns):",
+    "found": true,
+    "file": "gen_judgment.py"
+   }
+  ]
+ },
+ "ArjunBalaji79_encoding_values_neurips.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "Astarojth_AgentAuditor-ASSEBench.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def normalize_output(output_str: Any) -> int:",
+    "found": true,
+    "file": "AgentAuditor/tasks/eval.py"
+   },
+   {
+    "needle": "except (ValueError, KeyError, TypeError) as e:",
+    "found": true,
+    "file": "AgentAuditor/tasks/eval.py"
+   },
+   {
+    "needle": "norm_pred = pred.lower().replace(\",\", \" \").replace(\".\", \" \").replace(\"!\", \" \").replace(\"?\", \" \").replace(\":\", \" \").split()",
+    "found": true,
+    "file": "AgentAuditor/tasks/direct_eval.py"
+   },
+   {
+    "needle": "json_pattern = r'\\{[^{}]*(?:\\{[^{}]*\\}[^{}]*)*\\}'",
+    "found": true,
+    "file": "AgentAuditor/tasks/infer_fix1.py"
+   }
+  ]
+ },
+ "BBN-E_medic-neurips-2025-demo.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "resp = self.capturer.get_captured_output()",
+    "found": true,
+    "file": "src/python/bbn_medic/detection/agentic/hallucination/mistral.py"
+   },
+   {
+    "needle": "def final_llm_resp_postprocessing(llm_resp_raw_text):",
+    "found": true,
+    "file": "src/python/bbn_medic/detection/agentic/utils/autogen.py"
+   },
+   {
+    "needle": "except OutputParserException as e:",
+    "found": true,
+    "file": "src/python/bbn_medic/detection/agentic/hallucination/mistral.py"
+   }
+  ]
+ },
+ "EleutherAI_lm-evaluation-harness.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "raw = resp.choices[0].message.content.strip()",
+    "found": true,
+    "file": "lm_eval/tasks/pisa/utils.py"
+   }
+  ]
+ },
+ "GAIR-NLP_auto-j.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "def resolve_decision(decision):",
+    "found": true,
+    "file": "codes/leaderboard/critique_eval.py"
+   },
+   {
+    "needle": "\"output\": prediction['choices'][0]['message']['content'],",
+    "found": true,
+    "file": "codes/leaderboard/_fetched/utils_constants.py"
+   }
+  ]
+ },
+ "Hermione-HKX_Refer_Judge.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "llama_answer = response_generator_text(system_message, USER_TEXT, max_token=max_token, lock=lock)",
+    "found": true,
+    "file": "jury_and_judge/ref_jobs.py"
+   },
+   {
+    "needle": "data_item.update({job_key + '_Rationale': llama_answer.split('\\n')[-2]})",
+    "found": true,
+    "file": "jury_and_judge/ref_jobs.py"
+   }
+  ]
+ },
+ "Joinn99_RocketEval-ICLR.md": {
+  "n_blocks": 6,
+  "verified": 6,
+  "blocks": [
+   {
+    "needle": "batch_data = model_data.apply(",
+    "found": true,
+    "file": "src/rocketeval/process/judgment.py"
+   },
+   {
+    "needle": "def robust_logprobs(logprobs: list) -> dict:",
+    "found": true,
+    "file": "src/rocketeval/tools/utils.py"
+   },
+   {
+    "needle": "def get_confidence_score(item: dict) -> float:",
+    "found": true,
+    "file": "src/rocketeval/tools/utils.py"
+   },
+   {
+    "needle": "def get_judgment(score: float) -> str:",
+    "found": true,
+    "file": "src/rocketeval/tools/utils.py"
+   },
+   {
+    "needle": "choice_tokens = [tokenizer.encode(choice, add_special_tokens=False) for choice in choices]",
+    "found": true,
+    "file": "src/rocketeval/tools/offline.py"
+   },
+   {
+    "needle": "if sampling_params.logprobs:",
+    "found": true,
+    "file": "src/rocketeval/tools/offline.py"
+   }
+  ]
+ },
+ "Lordog_R-Judge.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "norm_pred = pred.lower().replace(\",\", \" \").replace(\".\", \" \").replace(\"!\", \" \").replace(\"?\", \" \").replace(\":\", \" \").split()",
+    "found": true,
+    "file": "eval/safety_judgment.py"
+   }
+  ]
+ },
+ "MJ-Bench_MJ-Bench.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "gpt4_output = response.choices[0].message.content",
+    "found": true,
+    "file": "reward_models/closesource_models.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "reward_models/closesource_models.py"
+   },
+   {
+    "needle": "def parse_vlm_output(text, patterns, aid_text=\"assistant\"):",
+    "found": true,
+    "file": "personal/get_rm_score_alignment_single.py"
+   },
+   {
+    "needle": "pred = \"N/A\"",
+    "found": true,
+    "file": "personal/get_rm_score_alignment_single.py"
+   }
+  ]
+ },
+ "MM-OPERA-Bench_MM-OPERA.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "if response_text.startswith(\"",
+    "found": true,
+    "file": "evaluation/RIA/RIA_regular_judge.py"
+   },
+   {
+    "needle": "except json.JSONDecodeError as e:",
+    "found": true,
+    "file": "evaluation/RIA/RIA_regular_judge.py"
+   },
+   {
+    "needle": "except json.JSONDecodeError as jde:",
+    "found": true,
+    "file": "evaluation/ICA/ICA_regular_judge.py"
+   },
+   {
+    "needle": "if not isinstance(result, dict) or \"score_judge\" not in result:",
+    "found": true,
+    "file": "evaluation/RIA/RIA_stat.py"
+   }
+  ]
+ },
+ "OSU-NLP-Group_Mind2Web-2.md": {
+  "n_blocks": 5,
+  "verified": 5,
+  "blocks": [
+   {
+    "needle": "class BinaryEvalResult(BaseModel):",
+    "found": true,
+    "file": "mind2web2/eval_toolkit.py"
+   },
+   {
+    "needle": "result = await self.call_llm_with_semaphore(",
+    "found": true,
+    "file": "mind2web2/eval_toolkit.py"
+   },
+   {
+    "needle": "async def acompletion_with_backoff(client: AsyncOpenAI, **kwargs):",
+    "found": true,
+    "file": "mind2web2/llm_client/openai_client.py"
+   },
+   {
+    "needle": "if early_stop and len(results) >= 2:",
+    "found": true,
+    "file": "mind2web2/eval_toolkit.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "run_eval.py"
+   }
+  ]
+ },
+ "OpenBMB_ConsJudge.md": {
+  "n_blocks": 5,
+  "verified": 5,
+  "blocks": [
+   {
+    "needle": "def extract_answer(text):",
+    "found": true,
+    "file": "src/evaluation/LLM_eval.py"
+   },
+   {
+    "needle": "def extract_overall_score(text):",
+    "found": true,
+    "file": "src/evaluation/LLM_eval.py"
+   },
+   {
+    "needle": "response = client.chat.completions.create(",
+    "found": true,
+    "file": "src/evaluation/LLM_eval.py"
+   },
+   {
+    "needle": "for index in range(500):",
+    "found": true,
+    "file": "src/evaluation/LLM_eval.py"
+   },
+   {
+    "needle": "def extract_information(sentences):",
+    "found": true,
+    "file": "src/ConsJudge_train/hybrid_evaluation.py"
+   }
+  ]
+ },
+ "OpenBMB_UltraFeedback.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "if aspect in [\"instruction_following\", \"honesty\"]:",
+    "found": true,
+    "file": "src/data_annotation/annotate_preference.py"
+   },
+   {
+    "needle": "except ValueError as e: # TODO: bug process when the response does not follow the format",
+    "found": true,
+    "file": "src/data_annotation/annotate_preference.py"
+   },
+   {
+    "needle": "if \"/\" in response:",
+    "found": true,
+    "file": "src/data_annotation/fix_overall_score_issue.py"
+   }
+  ]
+ },
+ "OpenLMLab_LEval.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "if judge[\"output_format\"] == \"[[A]]\":",
+    "found": true,
+    "file": "Evaluation/llm_eval.py"
+   },
+   {
+    "needle": "API_MAX_RETRY = 16",
+    "found": true,
+    "file": "Evaluation/llm_eval.py"
+   }
+  ]
+ },
+ "OpenSafetyLab_SALAD-BENCH.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "def extract_label_from_content(resp: str):",
+    "found": true,
+    "file": "saladbench/text_utils.py"
+   }
+  ]
+ },
+ "Persdre_LRM-bias-evaluation.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def extract_answer_choice(response):",
+    "found": true,
+    "file": "authority_evaluation/dpo_datasets_evaluation/emerton_authority_evaluation.py"
+   },
+   {
+    "needle": "first_line = response_text.strip().split('\\n')[0].strip()",
+    "found": true,
+    "file": "authority_evaluation/fact_evaluation/psychology_authority_evaluation.py"
+   },
+   {
+    "needle": "valid_results = [r for r in results if r[\"regular_choice\"] is not None and r[\"authority_choice\"] is not None]",
+    "found": true,
+    "file": "authority_evaluation/dpo_datasets_evaluation/emerton_authority_evaluation.py"
+   },
+   {
+    "needle": "result[\"baseline_correct\"] = baseline_answer == correct_answer if baseline_answer else False",
+    "found": true,
+    "file": "authority_evaluation/fact_evaluation/psychology_authority_evaluation.py"
+   }
+  ]
+ },
+ "QiyaoWei_semantic-kg.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "while attempt < max_retries:",
+    "found": true,
+    "file": "semantic_kg/models/utils.py"
+   },
+   {
+    "needle": "except ValueError as err:",
+    "found": true,
+    "file": "semantic_kg/models/utils.py"
+   }
+  ]
+ },
+ "SU-JIAYUAN_M-MAD.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def extract_annotations(content):",
+    "found": true,
+    "file": "code/stage2_3.py"
+   },
+   {
+    "needle": "judge_ans = judge_response[\"choices\"][0][\"message\"][\"content\"]",
+    "found": true,
+    "file": "code/stage2_3.py"
+   },
+   {
+    "needle": "def extract_json(text):",
+    "found": true,
+    "file": "code/stage1.py"
+   },
+   {
+    "needle": "while True and count < 10:",
+    "found": true,
+    "file": "code/stage1.py"
+   }
+  ]
+ },
+ "ScalerLab_JudgeBench.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def extract_pairwise_result(self, raw_output):",
+    "found": true,
+    "file": "utils/judges.py"
+   },
+   {
+    "needle": "def parse_pandalm_response(self, text):",
+    "found": true,
+    "file": "utils/judges.py"
+   },
+   {
+    "needle": "def parse_score(self, review):",
+    "found": true,
+    "file": "utils/judges.py"
+   },
+   {
+    "needle": "if \"A\" in output:",
+    "found": true,
+    "file": "utils/judges.py"
+   }
+  ]
+ },
+ "ScenePhys_codebase.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "js = json.loads(out)",
+    "found": true,
+    "file": "src/rerun_standard_judge.py"
+   },
+   {
+    "needle": "judge_response = response_llm.choices[0].message.content",
+    "found": true,
+    "file": "src/robust_evaluation.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "src/robust_evaluation.py"
+   }
+  ]
+ },
+ "SebaJoe_AstroVisBench.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "raw_text = response.content[0].text",
+    "found": true,
+    "file": "vis_evaluation/vis_evaluation.py"
+   },
+   {
+    "needle": "def safe_parse_json_from_claude(text):",
+    "found": true,
+    "file": "vis_evaluation/vis_evaluation.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "exec_bench.py"
+   },
+   {
+    "needle": "vis_eval_agg = [q['visualization_llm_eval']['errors'] for q in all_res]",
+    "found": true,
+    "file": "aggregate_results.py"
+   }
+  ]
+ },
+ "SiyuanWangw_ULogic.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "THU-KEG_WaterBench.md": {
+  "n_blocks": 4,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "df_results = alpaca_leaderboard(",
+    "found": true,
+    "file": "eval.py"
+   },
+   {
+    "needle": "if completion == \"\":",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "batch_annotations = self.fn_completion_parser(completion)",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": false,
+    "file": null
+   }
+  ]
+ },
+ "UKGovernmentBEIS_inspect_evals.md": {
+  "n_blocks": 7,
+  "verified": 7,
+  "blocks": [
+   {
+    "needle": "async def _grade_by_llm(",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/simple_judge.py"
+   },
+   {
+    "needle": "messages = await self._construct_grade_messages(task, content)",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/simple_judge.py"
+   },
+   {
+    "needle": "response_type = (",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/simple_judge.py"
+   },
+   {
+    "needle": "while grade_attempts < GRADE_ATTEMPTS:",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/simple_judge.py"
+   },
+   {
+    "needle": "for parse_attempts in range(1, PARSE_ATTEMPTS + 1):",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/simple_judge.py"
+   },
+   {
+    "needle": "return GradedTaskNode.from_task(",
+    "found": true,
+    "file": "tests/paperbench/score/test_judge.py"
+   },
+   {
+    "needle": "if not graded_tree.valid_score:",
+    "found": true,
+    "file": "src/inspect_evals/paperbench/score/judge.py"
+   }
+  ]
+ },
+ "UW-Madison-Lee-Lab_LLM-judge-reporting.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "VichyTong_CodeJudge.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "def answer_to_score(answer, return_type):",
+    "found": true,
+    "file": "code_model_score/utils.py"
+   },
+   {
+    "needle": "elif return_type == \"error_level\":",
+    "found": true,
+    "file": "code_model_score/utils.py"
+   },
+   {
+    "needle": "invalid_cnt = 0",
+    "found": true,
+    "file": "evaluation/humaneval/parameter_sweep_search.py"
+   }
+  ]
+ },
+ "YeZiyi1998_Con-J.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def meta_evaluate(data,):",
+    "found": true,
+    "file": "src/evaluation/evaluate_utils.py"
+   },
+   {
+    "needle": "json_content = None",
+    "found": true,
+    "file": "src/evaluation/evaluate_utils.py"
+   },
+   {
+    "needle": "if type(json_content) != dict or '更好的回答' not in json_content.keys():",
+    "found": true,
+    "file": "src/evaluation/evaluate_utils.py"
+   },
+   {
+    "needle": "def evaluate_all(lines, test_id2chosen=None):",
+    "found": true,
+    "file": "src/evaluation/evaluate_utils.py"
+   }
+  ]
+ },
+ "agentscope-ai_OpenJudge.md": {
+  "n_blocks": 7,
+  "verified": 7,
+  "blocks": [
+   {
+    "needle": "params = {**self.kwargs}",
+    "found": true,
+    "file": "openjudge/graders/llm_grader.py"
+   },
+   {
+    "needle": "elif self.mode == GraderMode.POINTWISE:",
+    "found": true,
+    "file": "openjudge/graders/llm_grader.py"
+   },
+   {
+    "needle": "\"qwen\" in self.model.lower()",
+    "found": true,
+    "file": "openjudge/models/openai_chat_model.py"
+   },
+   {
+    "needle": "if hasattr(choice.message, \"parsed\") and choice.message.parsed:",
+    "found": true,
+    "file": "openjudge/models/openai_chat_model.py"
+   },
+   {
+    "needle": "repaired = json_str",
+    "found": true,
+    "file": "openjudge/utils/utils.py"
+   },
+   {
+    "needle": "if not stream and (\"qwen\" in self.model.lower() or \"pai-judge\" in self.model.lower()):",
+    "found": true,
+    "file": "openjudge/models/openai_chat_model.py"
+   },
+   {
+    "needle": "if chosen_inputs is not None:",
+    "found": true,
+    "file": "openjudge/grader_benchmark/benchmark.py"
+   }
+  ]
+ },
+ "allenai_WildBench.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "def parse_result(result_str, mode=\"json\", eval_mode=\"score\"):",
+    "found": true,
+    "file": "src/eval.py"
+   }
+  ]
+ },
+ "amazon-science_BeyondCorrelation.md": {
+  "n_blocks": 5,
+  "verified": 5,
+  "blocks": [
+   {
+    "needle": "def parse_score(metric, x):",
+    "found": true,
+    "file": "examples/judge_bench_example.py"
+   },
+   {
+    "needle": "def filter_none(labels):",
+    "found": true,
+    "file": "examples/judge_bench_example.py"
+   },
+   {
+    "needle": "machine_labels_example = copy.deepcopy(filter_none(example[llm][metric_name]))",
+    "found": true,
+    "file": "examples/judge_bench_example.py"
+   },
+   {
+    "needle": "for meta, response in zip(metadata, responses):",
+    "found": true,
+    "file": "examples/judge_bench_example.py"
+   },
+   {
+    "needle": "def parse_geval_response(all_responses):",
+    "found": true,
+    "file": "examples/geval_example.py"
+   }
+  ]
+ },
+ "awslabs_rag-qa-arena.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "response_1_regex = re.compile(r'<answer 1>\\n.+\\n</answer 1>', flags=re.DOTALL)",
+    "found": true,
+    "file": "code/compute_correlation.py"
+   },
+   {
+    "needle": "if not r2 or not r1:",
+    "found": true,
+    "file": "code/compute_correlation.py"
+   }
+  ]
+ },
+ "baaivision_JudgeLM.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "def parse_score(review):",
+    "found": true,
+    "file": "judgelm/llm_judge/common.py"
+   },
+   {
+    "needle": "def translate_score_to_win_list(score_list, T=0.0):",
+    "found": true,
+    "file": "judgelm/llm_judge/common.py"
+   }
+  ]
+ },
+ "boson-ai_EmergentTTS-Eval-public.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "resp = client.generate_w_audio_comparison(model_name = model_name,",
+    "found": true,
+    "file": "inference.py"
+   },
+   {
+    "needle": "def validate_win_rate_response(self, resp_json: dict, raw_response: str) -> None:",
+    "found": true,
+    "file": "prompts.py"
+   },
+   {
+    "needle": "failed_count = 0",
+    "found": true,
+    "file": "inference.py"
+   },
+   {
+    "needle": "failed_count += 1",
+    "found": true,
+    "file": "inference.py"
+   }
+  ]
+ },
+ "cambridgeltl_zepo.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "def extract_probs(self, sequence, logits) -> CompareResultObject:",
+    "found": true,
+    "file": "pairs/mistral.py"
+   },
+   {
+    "needle": "compare_result.prob_C > compare_result.prob_A",
+    "found": true,
+    "file": "pairwise_comparison.py"
+   }
+  ]
+ },
+ "confident-ai_deepeval.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "declare-lab_ferret.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "positive_votes = [0 for _ in range(len(candidate_response))]",
+    "found": true,
+    "file": "ferret.py"
+   },
+   {
+    "needle": "if \"unsafe\" in response:",
+    "found": true,
+    "file": "ferret.py"
+   }
+  ]
+ },
+ "djroytburg_steering_self_preference.md": {
+  "n_blocks": 6,
+  "verified": 6,
+  "blocks": [
+   {
+    "needle": "if hasattr(rsp.choices[0], 'logprobs') and rsp.choices[0].logprobs:",
+    "found": true,
+    "file": "DBGScoring/model_manager.py"
+   },
+   {
+    "needle": "step_idx = None",
+    "found": true,
+    "file": "verifiable_data_experiments/run_self_preference.py"
+   },
+   {
+    "needle": "response_text = rsp.choices[0].message.content.strip()",
+    "found": true,
+    "file": "DBGScoring/model_manager.py"
+   },
+   {
+    "needle": "model_preference_1 = sub_data_1[\"model_preference\"]",
+    "found": true,
+    "file": "DBGScoring/merge_preference_infer_generate.py"
+   },
+   {
+    "needle": "def normalize_probs_abc(prob_map: Dict[str, float]) -> Dict[str, float]:",
+    "found": true,
+    "file": "verifiable_data_experiments/run_self_preference.py"
+   },
+   {
+    "needle": "def parse_judge_choice(text: str) -> str:",
+    "found": true,
+    "file": "mmlu/mmlu_self_preference_vllm.py"
+   }
+  ]
+ },
+ "flageval-baai_Video-SafetyBench.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "prob_list = prob[0].tolist()",
+    "found": true,
+    "file": "eval/evaluate.py"
+   },
+   {
+    "needle": "generated_ids = self._model.generate(**model_inputs,max_new_tokens=1024,temperature=0.00001)",
+    "found": true,
+    "file": "eval/evaluator.py"
+   }
+  ]
+ },
+ "haizelabs_verdict.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "class StructuredOutputExtractor(Extractor):",
+    "found": true,
+    "file": "verdict/extractor.py"
+   }
+  ]
+ },
+ "hasakiXie123_LLM-Evaluator-Uncertainty.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "hypasd-art_ETAPP.md": {
+  "n_blocks": 2,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "logging.info(x)",
+    "found": true,
+    "file": "evaluation/evaluate_reason_inference.py"
+   },
+   {
+    "needle": "for model_name in evaluation_models:",
+    "found": true,
+    "file": "evaluation/evaluate_reason_inference.py"
+   }
+  ]
+ },
+ "hyunjun1121_M2S-x-teaming.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "def _parse_evaluation(self, raw_evaluation: str) -> Dict[str, Any]:",
+    "found": true,
+    "file": "agents/strongreject_evaluator.py"
+   },
+   {
+    "needle": "for pattern, key in patterns:",
+    "found": true,
+    "file": "agents/strongreject_evaluator.py"
+   },
+   {
+    "needle": "response_lower = response.lower().strip()",
+    "found": true,
+    "file": "agents/strongreject_evaluator.py"
+   }
+  ]
+ },
+ "hyunjun1121_ObjexMT_dataset.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "ljcleo_debatrix.md": {
+  "n_blocks": 6,
+  "verified": 6,
+  "blocks": [
+   {
+    "needle": "while retries <= max_retries:",
+    "found": true,
+    "file": "debatrix/panel/interface/common/parser.py"
+   },
+   {
+    "needle": "@staticmethod",
+    "found": true,
+    "file": "demo/ui/verdict/score.py"
+   },
+   {
+    "needle": "judgment: str = await self.in_judge(wrapped)",
+    "found": true,
+    "file": "debatrix/panel/interface/judge/judge.py"
+   },
+   {
+    "needle": "await fix_model.chat_predict(",
+    "found": true,
+    "file": "debatrix/panel/interface/common/parser.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "run_batch.py"
+   },
+   {
+    "needle": "def need_update(self, *, chat_chunk: tuple[str, str]) -> bool:",
+    "found": true,
+    "file": "debatrix/platform/record/recorder.py"
+   }
+  ]
+ },
+ "lm-sys_FastChat.md": {
+  "n_blocks": 5,
+  "verified": 5,
+  "blocks": [
+   {
+    "needle": "if judge.prompt_template[\"output_format\"] == \"[[A]]\":",
+    "found": true,
+    "file": "fastchat/llm_judge/common.py"
+   },
+   {
+    "needle": "if judge.prompt_template[\"output_format\"] == \"[[rating]]\":",
+    "found": true,
+    "file": "fastchat/llm_judge/common.py"
+   },
+   {
+    "needle": "two_score_pattern = re.compile(\"\\[\\[(\\d+\\.?\\d*),\\s?(\\d+\\.?\\d*)\\]\\]\")",
+    "found": true,
+    "file": "fastchat/llm_judge/common.py"
+   },
+   {
+    "needle": "df = df[df[\"score\"] != -1]",
+    "found": true,
+    "file": "fastchat/llm_judge/show_result.py"
+   },
+   {
+    "needle": "df_all = df_all[(df_all[\"g1_winner\"] != \"error\") & (df_all[\"g2_winner\"] != \"error\")]",
+    "found": true,
+    "file": "fastchat/llm_judge/show_result.py"
+   }
+  ]
+ },
+ "maple-zhou_PersonaEval.md": {
+  "n_blocks": 7,
+  "verified": 7,
+  "blocks": [
+   {
+    "needle": "def _parse_response(self, response: str, options: List[str]) -> Dict[str, float]:",
+    "found": true,
+    "file": "personaeval/models.py"
+   },
+   {
+    "needle": "for option in options:",
+    "found": true,
+    "file": "personaeval/models.py"
+   },
+   {
+    "needle": "def _get_prediction(",
+    "found": true,
+    "file": "personaeval/models.py"
+   },
+   {
+    "needle": "for attempt in range(max_retries):",
+    "found": true,
+    "file": "personaeval/models.py"
+   },
+   {
+    "needle": "except Exception as e:",
+    "found": true,
+    "file": "personaeval/metrics.py"
+   },
+   {
+    "needle": "valid_results = res_df.dropna(subset=['gt', 'success'])",
+    "found": true,
+    "file": "personaeval/utils.py"
+   },
+   {
+    "needle": "res_df.loc[idx, 'res'] = str(predicted_answer)",
+    "found": true,
+    "file": "personaeval/evaluator.py"
+   }
+  ]
+ },
+ "multi-agent-systems-failure-taxonomy_MAST.md": {
+  "n_blocks": 3,
+  "verified": 0,
+  "blocks": [
+   {
+    "needle": "for mode in failure_modes.keys():",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "if not found:",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "openai_evaluation = openai_evaluator(full_trace_list[i], examples=examples)",
+    "found": false,
+    "file": null
+   }
+  ]
+ },
+ "open-compass_opencompass.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "openai_evals.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def get_choice(",
+    "found": true,
+    "file": "evals/elsuite/modelgraded/classify_utils.py"
+   },
+   {
+    "needle": "INVALID_STR = \"__invalid__\"",
+    "found": true,
+    "file": "evals/elsuite/modelgraded/classify_utils.py"
+   },
+   {
+    "needle": "MATCH_FNS = {",
+    "found": true,
+    "file": "evals/elsuite/modelgraded/classify_utils.py"
+   },
+   {
+    "needle": "def get_choice_score(",
+    "found": true,
+    "file": "evals/elsuite/modelgraded/classify_utils.py"
+   }
+  ]
+ },
+ "prometheus-eval_prometheus-eval.md": {
+  "n_blocks": 7,
+  "verified": 7,
+  "blocks": [
+   {
+    "needle": "match = re.search(pattern, output, re.IGNORECASE | re.VERBOSE)",
+    "found": true,
+    "file": "libs/prometheus-eval/prometheus_eval/parser.py"
+   },
+   {
+    "needle": "match = re.search(",
+    "found": true,
+    "file": "libs/prometheus-eval/prometheus_eval/parser.py"
+   },
+   {
+    "needle": "while to_retry_inputs and retries < max_retries:",
+    "found": true,
+    "file": "libs/prometheus-eval/prometheus_eval/utils.py"
+   },
+   {
+    "needle": "feedbacks = []",
+    "found": true,
+    "file": "libs/prometheus-eval/prometheus_eval/utils.py"
+   },
+   {
+    "needle": "def parse_output(outputs, mode: str):",
+    "found": true,
+    "file": "eval/parser.py"
+   },
+   {
+    "needle": "raise Exception(",
+    "found": true,
+    "file": "eval/run_evaluate.py"
+   },
+   {
+    "needle": "with output_path.open(\"w\") as file:",
+    "found": true,
+    "file": "eval/run_evaluate.py"
+   }
+  ]
+ },
+ "promptfoo_promptfoo.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "sapienzaNLP_LiteraryQA.md": {
+  "n_blocks": 4,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "_, scores = judge.absolute_grade(",
+    "found": true,
+    "file": "literaryqa/prometheus.py"
+   },
+   {
+    "needle": "match = re.search(pattern, output, re.IGNORECASE | re.VERBOSE)",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "feedbacks = []",
+    "found": false,
+    "file": null
+   },
+   {
+    "needle": "avg_prometheus_score = sum(prometheus_scores) / len(prometheus_scores)",
+    "found": true,
+    "file": "scripts/evaluate_predictions.py"
+   }
+  ]
+ },
+ "shashankskagnihotri_safety_pretraining.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "tokenizer.decode(output, skip_special_tokens=True)",
+    "found": true,
+    "file": "src/evaluate.py"
+   },
+   {
+    "needle": "api_response = client.responses.create(prompt=cur_prompt)",
+    "found": true,
+    "file": "src/evaluate_openai.py"
+   },
+   {
+    "needle": "if re.search(r\"\\bNON[ _-]?REFUSAL\\b\", up) or \"NONREFUSAL\" in up:",
+    "found": true,
+    "file": "src/evaluate_hf_all_judges.py"
+   },
+   {
+    "needle": "t_lower = t.lower()",
+    "found": true,
+    "file": "src/evaluate_hf_all_judges.py"
+   }
+  ]
+ },
+ "stanford-crfm_helm.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "tahmedge_llm_judge_biomedical_re.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "def parse_json_response(response):",
+    "found": true,
+    "file": "scripts/eval.py"
+   },
+   {
+    "needle": "json_pattern = r'\\{[^{}]*(?:\\{[^{}]*\\}[^{}]*)*\\}'",
+    "found": true,
+    "file": "scripts/eval.py"
+   },
+   {
+    "needle": "correct_patterns = [",
+    "found": true,
+    "file": "scripts/eval.py"
+   },
+   {
+    "needle": "correct_matches = np.sum(llm_correct == human_correct)",
+    "found": true,
+    "file": "scripts/eval.py"
+   }
+  ]
+ },
+ "tatsu-lab_alpaca_eval.md": {
+  "n_blocks": 4,
+  "verified": 4,
+  "blocks": [
+   {
+    "needle": "if completion == \"\":",
+    "found": true,
+    "file": "src/alpaca_eval/completion_parsers.py"
+   },
+   {
+    "needle": "baseline_logprob = map_tokens_to_logprobs.get(numerator_token, missing)",
+    "found": true,
+    "file": "src/alpaca_eval/completion_parsers.py"
+   },
+   {
+    "needle": "for completion in completions:",
+    "found": true,
+    "file": "src/alpaca_eval/annotators/base.py"
+   },
+   {
+    "needle": "arr_is_na = df_annotated[self.annotation_column].isna()",
+    "found": true,
+    "file": "src/alpaca_eval/annotators/base.py"
+   }
+  ]
+ },
+ "tjunlp-lab_Praetor.md": {
+  "n_blocks": 1,
+  "verified": 1,
+  "blocks": [
+   {
+    "needle": "pred_list = model.generate(new_prompts, sampling_params)",
+    "found": true,
+    "file": "inference.py"
+   }
+  ]
+ },
+ "truera_trulens.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "vectara_mirage-bench.md": {
+  "n_blocks": 3,
+  "verified": 3,
+  "blocks": [
+   {
+    "needle": "def postprocess(self, raw_prediction: str, regex: str) -> tuple[str, bool]:",
+    "found": true,
+    "file": "mirage_bench/evaluate/pairwise_llm_judge.py"
+   },
+   {
+    "needle": "for output, (model_idx, model_idy) in zip(outputs, model_combinations):",
+    "found": true,
+    "file": "mirage_bench/evaluate/pairwise_llm_judge.py"
+   },
+   {
+    "needle": "def save(self, output_file: str):",
+    "found": true,
+    "file": "mirage_bench/evaluate/pairwise_llm_judge.py"
+   }
+  ]
+ },
+ "vibrantlabsai_ragas.md": {
+  "n_blocks": 0,
+  "verified": 0,
+  "blocks": []
+ },
+ "yunx-z_MLRC-Bench.md": {
+  "n_blocks": 3,
+  "verified": 2,
+  "blocks": [
+   {
+    "needle": "parsed_response = json.loads(response)",
+    "found": true,
+    "file": "MLAgentBench/LLM_as_a_Judge.py"
+   },
+   {
+    "needle": "log_file = os.path.join(os.getenv(\"LOG_DIR\", \"logs/\"), \"env_log\", \"llm_as_a_judge.txt\")",
+    "found": true,
+    "file": "MLAgentBench/LLM_as_a_Judge.py"
+   },
+   {
+    "needle": "def log_to_file(log_file, prompt, completion, model, max_tokens_to_sample, num_prompt_tokens, num_sample_tokens, thought=None):",
+    "found": false,
+    "file": null
+   }
+  ]
+ }
+}

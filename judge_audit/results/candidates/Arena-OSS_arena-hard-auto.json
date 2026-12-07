@@ -1,0 +1,25 @@
+{
+ "repo": "Arena-OSS_arena-hard-auto",
+ "n_files_flagged": 1,
+ "counts": {
+  "substring_verdict": 2
+ },
+ "files": [
+  {
+   "path": "qa_browser.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 109,
+     "kind": "substring_verdict",
+     "text": "if isinstance(content, dict) and 'answer' in content:"
+    },
+    {
+     "line": 145,
+     "kind": "substring_verdict",
+     "text": "if isinstance(judgment, dict) and 'answer' in judgment:"
+    }
+   ]
+  }
+ ]
+}

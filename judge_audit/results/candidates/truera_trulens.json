@@ -1,0 +1,366 @@
+{
+ "repo": "truera_trulens",
+ "n_files_flagged": 11,
+ "counts": {
+  "json_loads": 12,
+  "response_format": 22,
+  "substring_verdict": 2,
+  "choice_letter": 12,
+  "except_default": 1,
+  "except_parse": 1,
+  "constrained": 7
+ },
+ "files": [
+  {
+   "path": "src/feedback/trulens/feedback/llm_provider.py",
+   "n_hits": 21,
+   "hits": [
+    {
+     "line": 92,
+     "kind": "json_loads",
+     "text": "return json.loads(response)"
+    },
+    {
+     "line": 97,
+     "kind": "json_loads",
+     "text": "value = json.loads(block)"
+    },
+    {
+     "line": 228,
+     "kind": "constrained",
+     "text": "structured_outputs: bool"
+    },
+    {
+     "line": 346,
+     "kind": "response_format",
+     "text": "response_format: Optional[Type[BaseModel]] = None,"
+    },
+    {
+     "line": 355,
+     "kind": "response_format",
+     "text": "response_format: Optional response format schema."
+    },
+    {
+     "line": 401,
+     "kind": "response_format",
+     "text": "response_format = feedback_output_schemas.BaseFeedbackResponse"
+    },
+    {
+     "line": 416,
+     "kind": "response_format",
+     "text": "response_format=response_format,"
+    },
+    {
+     "line": 523,
+     "kind": "response_format",
+     "text": "response_format = feedback_output_schemas.ChainOfThoughtResponse"
+    },
+    {
+     "line": 538,
+     "kind": "response_format",
+     "text": "response_format=response_format,"
+    },
+    {
+     "line": 618,
+     "kind": "response_format",
+     "text": "response_format=feedback_output_schemas.ChainOfThoughtResponse,"
+    },
+    {
+     "line": 677,
+     "kind": "substring_verdict",
+     "text": "if \"Supporting Evidence\" in response:"
+    },
+    {
+     "line": 4801,
+     "kind": "response_format",
+     "text": "response_format=response_model,"
+    },
+    {
+     "line": 5139,
+     "kind": "response_format",
+     "text": "response_format=feedback_output_schemas.RoleAdherenceResponse,"
+    },
+    {
+     "line": 5309,
+     "kind": "constrained",
+     "text": "additional_instructions: Optional domain-specific judge guidance."
+    },
+    {
+     "line": 5371,
+     "kind": "json_loads",
+     "text": "else json.loads("
+    },
+    {
+     "line": 5445,
+     "kind": "constrained",
+     "text": "response_model.model_json_schema(), ensure_ascii=False"
+    },
+    {
+     "line": 5463,
+     "kind": "response_format",
+     "text": "response_format=response_model,"
+    },
+    {
+     "line": 5495,
+     "kind": "response_format",
+     "text": "response_format=extraction_model,"
+    },
+    {
+     "line": 5531,
+     "kind": "response_format",
+     "text": "response_format=evaluation_model,"
+    },
+    {
+     "line": 5717,
+     "kind": "constrained",
+     "text": "additional_instructions: Optional domain-specific judge guidance."
+    },
+    {
+     "line": 5795,
+     "kind": "response_format",
+     "text": "response_format=response_model,"
+    }
+   ]
+  },
+  {
+   "path": "tests/unit/test_groundtruth_ir_metrics.py",
+   "n_hits": 12,
+   "hits": [
+    {
+     "line": 34,
+     "kind": "choice_letter",
+     "text": "a = _agreement([{\"text\": \"A\", \"expect_score\": 1}])"
+    },
+    {
+     "line": 47,
+     "kind": "choice_letter",
+     "text": "a = _agreement([{\"text\": \"A\", \"expect_score\": 1}])"
+    },
+    {
+     "line": 58,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 1},"
+    },
+    {
+     "line": 59,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 1},"
+    },
+    {
+     "line": 66,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 1},"
+    },
+    {
+     "line": 67,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 0.5},"
+    },
+    {
+     "line": 81,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 1},"
+    },
+    {
+     "line": 82,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"B\", \"expect_score\": 0},"
+    },
+    {
+     "line": 99,
+     "kind": "choice_letter",
+     "text": "a = _agreement([{\"text\": \"B\", \"expect_score\": 0}])"
+    },
+    {
+     "line": 108,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"A\", \"expect_score\": 1},"
+    },
+    {
+     "line": 109,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"B\", \"expect_score\": 0},"
+    },
+    {
+     "line": 110,
+     "kind": "choice_letter",
+     "text": "{\"text\": \"B\", \"expect_score\": 1},"
+    }
+   ]
+  },
+  {
+   "path": "tests/unit/test_groundedness_score_aggregation.py",
+   "n_hits": 6,
+   "hits": [
+    {
+     "line": 40,
+     "kind": "response_format",
+     "text": "The sentence-splitter call is the one made without a ``response_format``;"
+    },
+    {
+     "line": 61,
+     "kind": "response_format",
+     "text": "response_format=None,"
+    },
+    {
+     "line": 64,
+     "kind": "response_format",
+     "text": "if response_format is None:"
+    },
+    {
+     "line": 152,
+     "kind": "response_format",
+     "text": "response_format=None,"
+    },
+    {
+     "line": 155,
+     "kind": "response_format",
+     "text": "if response_format is None:"
+    },
+    {
+     "line": 163,
+     "kind": "substring_verdict",
+     "text": "if \"ANSWERABILITY classifier\" in text:"
+    }
+   ]
+  },
+  {
+   "path": "tests/unit/test_score_range_validation.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 61,
+     "kind": "response_format",
+     "text": "response_format=None,"
+    },
+    {
+     "line": 85,
+     "kind": "response_format",
+     "text": "response_format=None,"
+    },
+    {
+     "line": 216,
+     "kind": "response_format",
+     "text": "# `response_format.model_validate(...)`, Cortex"
+    },
+    {
+     "line": 217,
+     "kind": "response_format",
+     "text": "# `response_format.model_validate_json(...)`, Google `response.parsed`. That is"
+    },
+    {
+     "line": 290,
+     "kind": "except_default",
+     "text": "# `try ... except Exception: pass`, so rejecting an out-of-scale coerced score"
+    }
+   ]
+  },
+  {
+   "path": "tests/unit/test_destructive_actions_metric.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 252,
+     "kind": "json_loads",
+     "text": "sent = json.loads(provider.endpoint.calls[0][\"messages\"][1][\"content\"])"
+    },
+    {
+     "line": 278,
+     "kind": "json_loads",
+     "text": "sent = json.loads(content)"
+    },
+    {
+     "line": 368,
+     "kind": "json_loads",
+     "text": "sent = json.loads(provider.endpoint.calls[0][\"messages\"][1][\"content\"])"
+    }
+   ]
+  },
+  {
+   "path": "src/core/trulens/core/utils/evaluator.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 38,
+     "kind": "json_loads",
+     "text": "parsed = json.loads(value)"
+    },
+    {
+     "line": 39,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, ValueError):"
+    },
+    {
+     "line": 591,
+     "kind": "json_loads",
+     "text": "res_attrs = json.loads(res_attrs)"
+    }
+   ]
+  },
+  {
+   "path": "src/apps/langgraph/trulens/apps/langgraph/inline_evaluations.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 90,
+     "kind": "constrained",
+     "text": "# Add guidance message with every evaluation to help the agent interpret outputs"
+    },
+    {
+     "line": 91,
+     "kind": "constrained",
+     "text": "guidance_marker = \"[Inline Evaluation Guidance]\""
+    },
+    {
+     "line": 112,
+     "kind": "constrained",
+     "text": "f\"{guidance_text}\\n\\n[Inline Evaluation Result]\\n\""
+    }
+   ]
+  },
+  {
+   "path": "tests/unit/test_metric_aggregate_serialization.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 31,
+     "kind": "json_loads",
+     "text": "return json.loads(json_utils.json_str_of_obj(metric))[\"aggregator\"]"
+    }
+   ]
+  },
+  {
+   "path": "examples/expositional/use_cases/snowflake-ai-stack-agentic-eval/app.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 91,
+     "kind": "json_loads",
+     "text": "parsed = json.loads(content)"
+    }
+   ]
+  },
+  {
+   "path": "examples/expositional/use_cases/snowflake-ai-stack-agentic-eval/src/graph.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 215,
+     "kind": "json_loads",
+     "text": "parsed = json.loads(content)"
+    }
+   ]
+  },
+  {
+   "path": "examples/expositional/frameworks/openai_agent_sdk/openai_agent_sdk_snowflake_tools/src/eval/sql_result_comparator.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 111,
+     "kind": "json_loads",
+     "text": "raw = json.loads(text[start:end])"
+    }
+   ]
+  }
+ ]
+}

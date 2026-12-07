@@ -1,0 +1,550 @@
+{
+ "repo": "agentscope-ai_OpenJudge",
+ "n_files_flagged": 28,
+ "counts": {
+  "substring_verdict": 4,
+  "response_format": 6,
+  "json_loads_whole": 1,
+  "json_loads": 20,
+  "constrained": 6,
+  "except_parse": 14,
+  "final_channel": 12,
+  "choice_letter": 6,
+  "regex_extract": 4
+ },
+ "files": [
+  {
+   "path": "openjudge/graders/format/reasoning_tool_format.py",
+   "n_hits": 12,
+   "hits": [
+    {
+     "line": 46,
+     "kind": "final_channel",
+     "text": "self._think_answer_pattern = re.compile(r\"^\\s*<think>.*?</think>\\s*<answer>.*?</answer>\\s*$\", re.DOTALL)"
+    },
+    {
+     "line": 86,
+     "kind": "final_channel",
+     "text": ">>> result = await grader.aevaluate(\"思考过程</think>\\\\n<answer>最终答案</answer>\")"
+    },
+    {
+     "line": 90,
+     "kind": "final_channel",
+     "text": ">>> result = await grader.aevaluate(\"思考过程</think>\\\\n<function_call>"
+    },
+    {
+     "line": 109,
+     "kind": "final_channel",
+     "text": "# Case 1: <think></think> + <answer></answer>"
+    },
+    {
+     "line": 120,
+     "kind": "final_channel",
+     "text": "and response.count(\"</think>\") == 1"
+    },
+    {
+     "line": 127,
+     "kind": "final_channel",
+     "text": "\"Valid <think></think> + <answer></answer> format\","
+    },
+    {
+     "line": 131,
+     "kind": "final_channel",
+     "text": "\"Invalid <think></think> + <answer></answer> format\","
+    },
+    {
+     "line": 143,
+     "kind": "final_channel",
+     "text": "valid_format = response.count(\"<think>\") == 1 and response.count(\"</think>\") == 1"
+    },
+    {
+     "line": 167,
+     "kind": "json_loads",
+     "text": "tool_call_json = json.loads("
+    },
+    {
+     "line": 187,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 195,
+     "kind": "final_channel",
+     "text": "\"Valid <think></think> + <tool_call></tool_call> format with valid JSON\","
+    },
+    {
+     "line": 204,
+     "kind": "final_channel",
+     "text": "\"Invalid <think></think> + <tool_call></tool_call> format\","
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/grpo/pairwise/reward_fn.py",
+   "n_hits": 6,
+   "hits": [
+    {
+     "line": 54,
+     "kind": "choice_letter",
+     "text": "if \"A\" in preference_content and \"B\" not in preference_content:"
+    },
+    {
+     "line": 56,
+     "kind": "choice_letter",
+     "text": "elif \"B\" in preference_content and \"A\" not in preference_content:"
+    },
+    {
+     "line": 58,
+     "kind": "choice_letter",
+     "text": "elif \"TIE\" in preference_content or (\"A\" in preference_content and \"B\" in preference_content):"
+    },
+    {
+     "line": 82,
+     "kind": "choice_letter",
+     "text": "response_id: Current response ID ('A' or 'B')"
+    },
+    {
+     "line": 117,
+     "kind": "choice_letter",
+     "text": "response_id = ground_truth.get(\"response_id\", \"A\")"
+    },
+    {
+     "line": 208,
+     "kind": "choice_letter",
+     "text": "ground_truth = {\"preference\": \"A\", \"preference_strength\": 2, \"response_id\": \"A\", \"task_type\": \"pairwise\"}"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/models/litellm_chat_model.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 137,
+     "kind": "response_format",
+     "text": "# Some providers reject a full JSON schema; use a simple json_object."
+    },
+    {
+     "line": 138,
+     "kind": "response_format",
+     "text": "# deepseek included: it returns 400 \"This response_format type is unavailable now\"."
+    },
+    {
+     "line": 141,
+     "kind": "response_format",
+     "text": "f\"Model '{self.model}' detected: switching to 'json_object' response_format for compatibility\""
+    },
+    {
+     "line": 143,
+     "kind": "response_format",
+     "text": "call_kwargs[\"response_format\"] = {\"type\": \"json_object\"}"
+    },
+    {
+     "line": 145,
+     "kind": "response_format",
+     "text": "call_kwargs[\"response_format\"] = structured_model"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/tool/tool_call_step_sequence_match.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 107,
+     "kind": "json_loads",
+     "text": "params = json.loads(raw_args)"
+    },
+    {
+     "line": 108,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 147,
+     "kind": "json_loads",
+     "text": "params = json.loads(raw_args)"
+    },
+    {
+     "line": 148,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/skills/design.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 63,
+     "kind": "constrained",
+     "text": "- Penalize: SKILL.md is a dump of all content (>500 lines, no offloading); references directory exists but files are never triggered (orphan references); loading guidance only listed at the end withou"
+    },
+    {
+     "line": 108,
+     "kind": "constrained",
+     "text": "4. Check Specification Compliance (D3): does the description answer WHAT + WHEN + contain searchable KEYWORDS? Is any trigger guidance buried in the body?"
+    },
+    {
+     "line": 131,
+     "kind": "constrained",
+     "text": "- 2: Weak — mostly redundant content; generic procedures without thinking frameworks; vague description missing trigger scenarios; SKILL.md dump or orphan references; significant freedom mismatch; usa"
+    },
+    {
+     "line": 132,
+     "kind": "constrained",
+     "text": "- 1: Poor — explains basics Claude already knows; no domain-specific thinking or procedures; description too generic to trigger correctly; no content layering; severely mismatched constraint level; no"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/grpo/grader_rl_dataset.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 625,
+     "kind": "json_loads",
+     "text": "parsed_data = json.loads(context)"
+    },
+    {
+     "line": 630,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, TypeError, Exception):"
+    },
+    {
+     "line": 658,
+     "kind": "json_loads",
+     "text": "parsed_data = json.loads(context)"
+    },
+    {
+     "line": 666,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, TypeError, Exception):"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/grpo/pointwise/grader_reward_fn.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 43,
+     "kind": "regex_extract",
+     "text": "match = re.search(score_pattern, response_text, re.DOTALL)"
+    },
+    {
+     "line": 48,
+     "kind": "regex_extract",
+     "text": "numbers = re.findall(r\"\\d+\", score_content)"
+    },
+    {
+     "line": 64,
+     "kind": "regex_extract",
+     "text": "match = re.search(r'\"score\"\\s*:\\s*(\\d+)', response_text)"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/paper_review/graders/rebuttal_assessment.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 21,
+     "kind": "regex_extract",
+     "text": "json_match = re.search(r\"\\{[\\s\\S]*\\}\", text)"
+    },
+    {
+     "line": 24,
+     "kind": "json_loads",
+     "text": "data = json.loads(json_match.group())"
+    },
+    {
+     "line": 43,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, ValueError, TypeError):"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/grader_benchmark/agent_grader_registry.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 62,
+     "kind": "substring_verdict",
+     "text": "if \"tool_responses\" in resp:"
+    },
+    {
+     "line": 107,
+     "kind": "substring_verdict",
+     "text": "if \"response\" in resp:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/code/_utils/__init__.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 32,
+     "kind": "json_loads_whole",
+     "text": "solution = completion.split(\"```python\")[-1].split(\"```\")[0]"
+    },
+    {
+     "line": 36,
+     "kind": "json_loads",
+     "text": "test_cases = json.loads(test_cases)"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/code/_utils/testing_util.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 321,
+     "kind": "json_loads",
+     "text": "inputs = [json.loads(line) for line in inputs.split(\"\\n\")]"
+    },
+    {
+     "line": 322,
+     "kind": "json_loads",
+     "text": "in_outs[\"outputs\"][index] = json.loads("
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/action/action_loop.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 87,
+     "kind": "json_loads",
+     "text": "args = json.loads(raw_args)"
+    },
+    {
+     "line": 88,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/trajectory/trajectory_step_efficiency.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 132,
+     "kind": "json_loads",
+     "text": "parsed_args = json.loads(args) if isinstance(args, str) else args"
+    },
+    {
+     "line": 134,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/trajectory/trajectory_comprehensive.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 516,
+     "kind": "json_loads",
+     "text": "args = json.dumps(json.loads(tool_args), ensure_ascii=False)"
+    },
+    {
+     "line": 518,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/tool/tool_call_precision_recall_match.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 108,
+     "kind": "json_loads",
+     "text": "arguments = json.loads(raw_args)"
+    },
+    {
+     "line": 109,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/tool/tool_usage_efficiency.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 79,
+     "kind": "json_loads",
+     "text": "args = json.loads(raw_args) if isinstance(raw_args, str) else raw_args"
+    },
+    {
+     "line": 83,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, AttributeError):"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/tool/tool_call_accuracy.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 269,
+     "kind": "json_loads",
+     "text": "tool_call = json.loads(match)"
+    },
+    {
+     "line": 271,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/format/json/json_validator.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 79,
+     "kind": "json_loads",
+     "text": "json.loads(response, parse_constant=reject_non_finite)"
+    },
+    {
+     "line": 80,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/format/json/json_match.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 165,
+     "kind": "json_loads",
+     "text": "response_json = json.loads(response, parse_float=Decimal, parse_constant=reject_non_finite)"
+    },
+    {
+     "line": 175,
+     "kind": "json_loads",
+     "text": "reference_json = json.loads(reference, parse_float=Decimal, parse_constant=reject_non_finite)"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/bradley-terry/dataset.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 74,
+     "kind": "json_loads",
+     "text": "self.chosen_messages = [json.loads(msg) for msg in self.dataframe[self.chosen_key].tolist()]"
+    },
+    {
+     "line": 75,
+     "kind": "json_loads",
+     "text": "self.rejected_messages = [json.loads(msg) for msg in self.dataframe[self.rejected_key].tolist()]"
+    }
+   ]
+  },
+  {
+   "path": "experiments/run_grader_evaluations.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 433,
+     "kind": "substring_verdict",
+     "text": "if status != \"success\" and \"error_output\" in result:"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/function_grader.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 114,
+     "kind": "substring_verdict",
+     "text": "...     if \"Paris\" in response and \"capital\" in response.lower():"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/agent/response/response_helpfulness.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 47,
+     "kind": "constrained",
+     "text": "- **Score 3**: Moderately helpful — Provides a correct but minimal answer without significant value-add, context, or proactive guidance"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/common/hallucination.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 47,
+     "kind": "constrained",
+     "text": "Focus only on factual accuracy. If context is provided, verify support from the context. If no context is provided or if the context is inconsistent with facts/common knowledge, verify factual correct"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/format/reasoning_format.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 80,
+     "kind": "final_channel",
+     "text": ">>> result = await grader.aevaluate(\"<think>Thought process</think>\\\\n<answer>Final answer</answer>\")"
+    }
+   ]
+  },
+  {
+   "path": "openjudge/graders/skills/threat_analysis.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 675,
+     "kind": "response_format",
+     "text": "# Fallback: model returned json_object format — parse content directly"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/grpo/chat_rl_dataset.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 445,
+     "kind": "final_channel",
+     "text": "<think>Analysis process based on principles</think><score>helpfulness score from 0 to 4</score>"
+    }
+   ]
+  },
+  {
+   "path": "cookbooks/training_judge_model/grpo/pointwise/utils/preprocess_grader_data.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 94,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    }
+   ]
+  }
+ ]
+}

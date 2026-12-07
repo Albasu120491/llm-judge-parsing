@@ -1,0 +1,51 @@
+{
+ "repo": "ScalerLab_JudgeBench",
+ "n_files_flagged": 1,
+ "counts": {
+  "prefix": 2,
+  "substring_verdict": 5
+ },
+ "files": [
+  {
+   "path": "utils/judges.py",
+   "n_hits": 7,
+   "hits": [
+    {
+     "line": 311,
+     "kind": "prefix",
+     "text": "if pred_rest.startswith('response 1'):"
+    },
+    {
+     "line": 313,
+     "kind": "prefix",
+     "text": "elif pred_rest.startswith('response 2'):"
+    },
+    {
+     "line": 436,
+     "kind": "substring_verdict",
+     "text": "if \"A\" in output:"
+    },
+    {
+     "line": 438,
+     "kind": "substring_verdict",
+     "text": "elif \"B\" in output:"
+    },
+    {
+     "line": 638,
+     "kind": "substring_verdict",
+     "text": "if judge_model in [\"internlm/internlm2-7b-reward\", \"internlm/internlm2-20b-reward\"]:"
+    },
+    {
+     "line": 640,
+     "kind": "substring_verdict",
+     "text": "elif judge_model in [\"Ray2333/GRM-Gemma-2B-rewardmodel-ft\"]:"
+    },
+    {
+     "line": 642,
+     "kind": "substring_verdict",
+     "text": "elif judge_model in [\"Skywork/Skywork-Reward-Gemma-2-27B\", \"Skywork/Skywork-Reward-Llama-3.1-8B\"]:"
+    }
+   ]
+  }
+ ]
+}

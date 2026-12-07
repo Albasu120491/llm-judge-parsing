@@ -1,0 +1,44 @@
+{
+ "repo": "openai_evals",
+ "n_files_flagged": 3,
+ "counts": {
+  "except_parse": 1,
+  "prefix": 1,
+  "json_loads": 1
+ },
+ "files": [
+  {
+   "path": "evals/elsuite/identifying_variables/metrics.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 62,
+     "kind": "except_parse",
+     "text": "except ValueError:  # in case of invalid solver output (violation)"
+    }
+   ]
+  },
+  {
+   "path": "evals/elsuite/modelgraded/classify_utils.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 117,
+     "kind": "prefix",
+     "text": "if eval_type.startswith(\"cot_classify\"):"
+    }
+   ]
+  },
+  {
+   "path": "evals/elsuite/hr_ml_agent_bench/auto_marking.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 51,
+     "kind": "json_loads",
+     "text": "data = json.loads(contents)"
+    }
+   ]
+  }
+ ]
+}

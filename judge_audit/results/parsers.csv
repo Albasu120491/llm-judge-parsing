@@ -1,0 +1,8 @@
+repo,judge_class,path_line,extraction_class,failure_behavior,logs_raw,quote
+Arena-OSS/arena-hard-auto,main,gen_judgment.py:21-31,whole_regex,skip,yes,"matches = pattern.findall(judgment.upper()); ... return matches[-1]"
+ScalerLab/JudgeBench,Vanilla,utils/judges.py:80-85,prefix_exact,raise,yes,"if raw_output == \"Output (a)\": ... raise Exception"
+ScalerLab/JudgeBench,PandaLM,utils/judges.py:153-160,prefix,default:0,yes,"if sp[0] in [\"1\", \"2\"] ... else: return 0"
+ScalerLab/JudgeBench,JudgeLM,utils/judges.py:248-258,prefix,default:[-1,-1],yes,"except Exception: return [-1, -1]"
+ScalerLab/JudgeBench,AutoJ,utils/judges.py:305-317,final_marker,none-skip,yes,"pos = raw_output.rfind('final decision is ')"
+ScalerLab/JudgeBench,Prometheus2,utils/judges.py:349-371,whole_regex,none-skip,yes,"re.search(explicit_pattern, output ...)"
+ScalerLab/JudgeBench,SkyworkCritic,utils/judges.py:436-441,whole_substring,none-skip,yes,"if \"A\" in output: decision = \"A>B\""

@@ -1,0 +1,86 @@
+Primary areas as assigned by authors (Paper Copilot lists, pulled 2026-12-06).
+ICLR 2025/2026: valid main-track submissions (accepted + rejected + withdrawn) / acceptance % of valid.
+ICLR 2027: under review (withdrawn in brackets). NeurIPS 2025 / ICML: accepted main-track papers only (rejects are not public there).
+NeurIPS 2026 has no primary areas in the file.
+
+primary area                                                                   ICLR 2025             ICLR 2026             ICLR 2027          NeurIPS 2025             ICML 2025             ICML 2026
+deep_learning                                                                          -                     -                     -                  1680                    48                    91
+deep_learning->large_language_models                                                   -                     -                     -                     -                   438                  1155
+applications                                                                           -                     -                     -                   981                    32                    93
+applications->computer_vision                                                          -                     -                     -                     -                   178                   515
+theory                                                                                 -                     -                     -                   476                    16                    38
+reinforcement_learning                                                                 -                     -                     -                   350                    68                   121
+deep_learning->generative_models_and_autoencoders                                      -                     -                     -                     -                   167                   349
+general_machine_learning                                                               -                     -                     -                   345                    54                    76
+social_and_economic_aspects_of_machine_learning                                        -                     -                     -                   394                     -                     -
+optimization                                                                     518/31%               713/27%        1348 (+186 wd)                   193                    44                    56
+applications to computer vision, audio, language, and other modali              1366/31%              2619/28%       3723 (+1482 wd)                     -                     -                     -
+machine_learning_for_sciences                                                          -                     -                     -                   324                     -                     -
+foundation or frontier models, including llms                                   1290/36%              2543/33%        5478 (+835 wd)                     -                     -                     -
+applications->chemistry_physics_and_earth_sciences                                     -                     -                     -                     -                   115                   202
+probabilistic_methods                                                                  -                     -                     -                   206                    20                    43
+applications->health_medicine                                                          -                     -                     -                     -                    70                   163
+applications->robotics                                                                 -                     -                     -                     -                    36                   158
+social_aspects->accountability_transparency_and_interpretability                       -                     -                     -                     -                    74                   140
+alignment, fairness, safety, privacy, and societal considerations               1046/32%              1609/26%        2602 (+496 wd)                     -                     -                     -
+generative models                                                               1061/36%              1604/31%        2170 (+601 wd)                     -                     -                     -
+datasets and benchmarks                                                          755/30%              1495/29%        2460 (+502 wd)                     -                     -                     -
+theory->learning_theory                                                                -                     -                     -                     -                    87                   123
+general_machine_learning->evaluation                                                   -                     -                     -                     -                    38                   121
+deep_learning->graph_neural_networks                                                   -                     -                     -                     -                   105                   112
+social_aspects->safety                                                                 -                     -                     -                     -                    44                   109
+deep_learning->foundation_models                                                       -                     -                     -                     -                    50                   109
+applications->language_speech_and_dialog                                               -                     -                     -                     -                    35                   108
+neuroscience_and_cognitive_science                                                     -                     -                     -                   161                     -                     -
+applications->everything_else                                                          -                     -                     -                     -                    50                    97
+unsupervised, self-supervised, semi-supervised, and supervised rep               864/27%              1119/24%        1638 (+411 wd)                     -                     -                     -
+applications->neuroscience_cognitive_science                                           -                     -                     -                     -                    45                    92
+general_machine_learning->causality                                                    -                     -                     -                     -                    67                    87
+general_machine_learning->transfer_multitask_and_metalearning                          -                     -                     -                     -                    54                    86
+deep_learning->robustness                                                              -                     -                     -                     -                    62                    86
+deep_learning->other_representation_learning                                           -                     -                     -                     -                    29                    86
+reinforcement learning                                                           672/34%              1019/30%        1941 (+318 wd)                     -                     -                     -
+general_machine_learning->representation_learning                                      -                     -                     -                     -                    51                    84
+social_aspects->privacy                                                                -                     -                     -                     -                    63                    78
+reinforcement_learning->deep_rl                                                        -                     -                     -                     -                    41                    77
+deep_learning->theory                                                                  -                     -                     -                     -                    46                    75
+deep_learning->attention_mechanisms                                                    -                     -                     -                     -                    38                    74
+deep_learning->algorithms                                                              -                     -                     -                     -                    55                    69
+applications to physical sciences (physics, chemistry, biology, et               540/33%               823/27%        1600 (+308 wd)                     -                     -                     -
+applications->time_series                                                              -                     -                     -                     -                    27                    68
+social_aspects->security                                                               -                     -                     -                     -                    30                    67
+other topics in machine learning (i.e., none of the above)                       554/27%               777/21%         899 (+184 wd)                     -                     -                     -
+interpretability and explainable ai                                              510/30%               751/27%        1416 (+296 wd)                     -                     -                     -
+deep_learning->sequential_models_time_series                                           -                     -                     -                     -                    41                    60
+deep_learning->everything_else                                                         -                     -                     -                     -                    37                    58
+theory->deep_learning                                                                  -                     -                     -                     -                    35                    53
+reinforcement_learning->batchoffline                                                   -                     -                     -                     -                    24                    53
+theory->online_learning_and_bandits                                                    -                     -                     -                     -                    57                    50
+social_aspects->alignment                                                              -                     -                     -                     -                    13                    50
+applications to robotics, autonomy, planning                                     244/37%               579/31%        1573 (+567 wd)                     -                     -                     -
+probabilistic_methods->bayesian_models_and_methods                                     -                     -                     -                     -                    16                    47
+deep_learning->selfsupervised_learning                                                 -                     -                     -                     -                    16                    46
+reinforcement_learning->multiagent                                                     -                     -                     -                     -                    30                    45
+transfer learning, meta learning, and lifelong learning                          371/26%               536/22%         873 (+234 wd)                     -                     -                     -
+theory->game_theory                                                                    -                     -                     -                     -                    31                    44
+learning on graphs and other geometries & topologies                             429/31%               500/23%         776 (+135 wd)                     -                     -                     -
+general_machine_learning->unsupervised_and_semisupervised_learning                     -                     -                     -                     -                    28                    41
+learning theory                                                                  361/39%               491/38%        1170 (+144 wd)                     -                     -                     -
+probabilistic_methods->monte_carlo_and_sampling_methods                                -                     -                     -                     -                    20                    40
+optimization->discrete_and_combinatorial_optimization                                  -                     -                     -                     -                    26                    40
+general_machine_learning->clustering                                                   -                     -                     -                     -                    32                    40
+theory->reinforcement_learning_and_planning                                            -                     -                     -                     -                    34                    37
+optimization->large_scale_parallel_and_distributed                                     -                     -                     -                     -                    31                    37
+learning on time series and dynamical systems                                    268/23%               444/23%         939 (+165 wd)                     -                     -                     -
+optimization->zeroorder_and_blackbox_optimization                                      -                     -                     -                     -                    11                    33
+general_machine_learning->hardware_and_software                                        -                     -                     -                     -                     8                    32
+theory->everything_else                                                                -                     -                     -                     -                    18                    31
+general_machine_learning->sequential_network_and_time_series_model                     -                     -                     -                     -                    17                    31
+general_machine_learning->everything_else                                              -                     -                     -                     -                    27                    31
+probabilistic methods (bayesian methods, variational inference, sa               233/36%               363/33%         741 (+117 wd)                     -                     -                     -
+theory->optimization                                                                   -                     -                     -                     -                    25                    30
+social_aspects->fairness                                                               -                     -                     -                     -                    23                    30
+applications to neuroscience & cognitive science                                 214/31%               358/31%         587 (+113 wd)                     -                     -                     -
+optimization->nonconvex                                                                -                     -                     -                     -                    13                    28
+theory->probabilistic_methods                                                          -                     -                     -                     -                    15                    27
+general_machine_learning->online_learning_active_learning_and_band                     -                     -                     -                     -                    31                    26

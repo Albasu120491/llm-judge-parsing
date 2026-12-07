@@ -1,0 +1,158 @@
+{"task_id": "T004", "error": "ValueError('bad plan shape')"}
+{"task_id": "T000", "error": "ValueError('bad plan shape')"}
+{"task_id": "T009", "error": "ValueError('bad plan shape')"}
+{"task_id": "T006", "error": "ValueError('bad plan shape')"}
+{"task_id": "T005", "error": "ValueError('bad plan shape')"}
+{"task_id": "T007", "error": "ValueError('bad plan shape')"}
+{"task_id": "T003", "error": "ValueError('bad plan shape')"}
+{"task_id": "T002", "error": "ValueError('bad plan shape')"}
+{"task_id": "T008", "error": "ValueError('bad plan shape')"}
+{"task_id": "T011", "error": "ValueError('bad plan shape')"}
+{"task_id": "T001", "error": "ValueError('bad plan shape')"}
+{"task_id": "T014", "error": "ValueError('bad plan shape')"}
+{"task_id": "T010", "error": "ValueError('bad executor shape')"}
+{"task_id": "T016", "error": "ValueError('bad plan shape')"}
+{"task_id": "T015", "error": "ValueError('bad plan shape')"}
+{"task_id": "T012", "error": "ValueError('bad plan shape')"}
+{"task_id": "T019", "error": "ValueError('bad plan shape')"}
+{"task_id": "T021", "error": "ValueError('bad plan shape')"}
+{"task_id": "T023", "error": "ValueError('bad plan shape')"}
+{"task_id": "T020", "error": "ValueError('bad executor shape')"}
+{"task_id": "T018", "error": "ValueError('bad plan shape')"}
+{"task_id": "T017", "error": "ValueError('bad plan shape')"}
+{"task_id": "T022", "error": "ValueError('bad plan shape')"}
+{"task_id": "T013", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T025", "error": "ValueError('bad plan shape')"}
+{"task_id": "T024", "error": "ValueError('bad plan shape')"}
+{"task_id": "T031", "error": "ValueError('bad single shape')"}
+{"task_id": "T027", "error": "ValueError('bad plan shape')"}
+{"task_id": "T028", "error": "ValueError('bad plan shape')"}
+{"task_id": "T032", "error": "ValueError('bad plan shape')"}
+{"task_id": "T029", "error": "ValueError('bad plan shape')"}
+{"task_id": "T033", "error": "ValueError('bad plan shape')"}
+{"task_id": "T026", "error": "ValueError('bad plan shape')"}
+{"task_id": "T035", "error": "ValueError('bad plan shape')"}
+{"task_id": "T038", "error": "ValueError('bad plan shape')"}
+{"task_id": "T039", "error": "ValueError('bad plan shape')"}
+{"task_id": "T034", "error": "ValueError('bad plan shape')"}
+{"task_id": "T030", "error": "ValueError('bad plan shape')"}
+{"task_id": "T037", "error": "ValueError('bad plan shape')"}
+{"task_id": "T040", "error": "ValueError('bad plan shape')"}
+{"task_id": "T041", "error": "ValueError('bad plan shape')"}
+{"task_id": "T008", "error": "ValueError('bad plan shape')"}
+{"task_id": "T007", "error": "ValueError('bad plan shape')"}
+{"task_id": "T004", "error": "ValueError('bad plan shape')"}
+{"task_id": "T002", "error": "ValueError('bad plan shape')"}
+{"task_id": "T001", "error": "ValueError('bad plan shape')"}
+{"task_id": "T009", "error": "ValueError('bad plan shape')"}
+{"task_id": "T000", "error": "ValueError('bad plan shape')"}
+{"task_id": "T011", "error": "ValueError('bad plan shape')"}
+{"task_id": "T012", "error": "ValueError('bad plan shape')"}
+{"task_id": "T005", "error": "ValueError('bad executor shape')"}
+{"task_id": "T006", "error": "ValueError('bad plan shape')"}
+{"task_id": "T014", "error": "ValueError('bad plan shape')"}
+{"task_id": "T010", "error": "ValueError('bad plan shape')"}
+{"task_id": "T016", "error": "ValueError('bad plan shape')"}
+{"task_id": "T019", "error": "ValueError('bad plan shape')"}
+{"task_id": "T017", "error": "ValueError('bad plan shape')"}
+{"task_id": "T018", "error": "ValueError('bad plan shape')"}
+{"task_id": "T021", "error": "ValueError('bad plan shape')"}
+{"task_id": "T024", "error": "ValueError('bad plan shape')"}
+{"task_id": "T022", "error": "ValueError('bad plan shape')"}
+{"task_id": "T025", "error": "ValueError('bad plan shape')"}
+{"task_id": "T028", "error": "ValueError('bad plan shape')"}
+{"task_id": "T027", "error": "ValueError('bad plan shape')"}
+{"task_id": "T029", "error": "ValueError('bad plan shape')"}
+{"task_id": "T032", "error": "ValueError('bad plan shape')"}
+{"task_id": "T034", "error": "ValueError('bad plan shape')"}
+{"task_id": "T026", "error": "ValueError('bad plan shape')"}
+{"task_id": "T033", "error": "ValueError('bad executor shape')"}
+{"task_id": "T030", "error": "ValueError('bad executor shape')"}
+{"task_id": "T035", "error": "ValueError('bad plan shape')"}
+{"task_id": "T039", "error": "ValueError('bad plan shape')"}
+{"task_id": "T038", "error": "ValueError('bad plan shape')"}
+{"task_id": "T031", "error": "ValueError('bad plan shape')"}
+{"task_id": "T042", "error": "ValueError('bad plan shape')"}
+{"task_id": "T040", "error": "ValueError('bad plan shape')"}
+{"task_id": "T041", "error": "ValueError('bad plan shape')"}
+{"task_id": "T046", "error": "ValueError('bad plan shape')"}
+{"task_id": "T043", "error": "ValueError('bad plan shape')"}
+{"task_id": "T000", "error": "ValueError('bad plan shape')"}
+{"task_id": "T007", "error": "ValueError('bad plan shape')"}
+{"task_id": "T004", "error": "ValueError('bad plan shape')"}
+{"task_id": "T005", "error": "ValueError('bad plan shape')"}
+{"task_id": "T002", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T014", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T008", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T018", "error": "ValueError('bad plan shape')"}
+{"task_id": "T022", "error": "ValueError('bad plan shape')"}
+{"task_id": "T027", "error": "ValueError('bad plan shape')"}
+{"task_id": "T009", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T025", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T032", "error": "ValueError('bad plan shape')"}
+{"task_id": "T034", "error": "ValueError('bad plan shape')"}
+{"task_id": "T035", "error": "ValueError('bad executor shape')"}
+{"task_id": "T040", "error": "ValueError('bad plan shape')"}
+{"task_id": "T030", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T043", "error": "ValueError('bad plan shape')"}
+{"task_id": "T041", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T044", "error": "ValueError('bad plan shape')"}
+{"task_id": "T048", "error": "ValueError('bad plan shape')"}
+{"task_id": "T045", "error": "ValueError('bad plan shape')"}
+{"task_id": "T050", "error": "ValueError('bad executor shape')"}
+{"task_id": "T051", "error": "ValueError('bad plan shape')"}
+{"task_id": "T052", "error": "ValueError('bad plan shape')"}
+{"task_id": "T053", "error": "ValueError('bad plan shape')"}
+{"task_id": "T054", "error": "ValueError('bad plan shape')"}
+{"task_id": "T060", "error": "ValueError('bad plan shape')"}
+{"task_id": "T059", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T063", "error": "ValueError('bad plan shape')"}
+{"task_id": "T061", "error": "ValueError('bad plan shape')"}
+{"task_id": "T064", "error": "ValueError('bad executor shape')"}
+{"task_id": "T067", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T066", "error": "ValueError('bad plan shape')"}
+{"task_id": "T057", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T068", "error": "ValueError('bad plan shape')"}
+{"task_id": "T069", "error": "ValueError('bad plan shape')"}
+{"task_id": "T070", "error": "ValueError('bad plan shape')"}
+{"task_id": "T056", "error": "AttributeError(\"'list' object has no attribute 'get'\")"}
+{"task_id": "T071", "error": "ValueError('bad plan shape')"}
+{"task_id": "T073", "error": "ValueError('bad plan shape')"}
+{"task_id": "T076", "error": "ValueError('bad plan shape')"}
+{"task_id": "T055", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T072", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T081", "error": "ValueError('bad plan shape')"}
+{"task_id": "T082", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T080", "error": "ValueError('bad executor shape')"}
+{"task_id": "T083", "error": "ValueError('bad plan shape')"}
+{"task_id": "T084", "error": "ValueError('bad plan shape')"}
+{"task_id": "T087", "error": "ValueError('bad plan shape')"}
+{"task_id": "T088", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T093", "error": "ValueError('bad plan shape')"}
+{"task_id": "T095", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T014", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T007", "error": "ValueError('bad plan shape')"}
+{"task_id": "T002", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T027", "error": "ValueError('bad plan shape')"}
+{"task_id": "T022", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T018", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T035", "error": "AttributeError(\"'str' object has no attribute 'items'\")"}
+{"task_id": "T043", "error": "ValueError('bad plan shape')"}
+{"task_id": "T044", "error": "ValueError('bad plan shape')"}
+{"task_id": "T051", "error": "ValueError('bad plan shape')"}
+{"task_id": "T052", "error": "ValueError('bad plan shape')"}
+{"task_id": "T054", "error": "ValueError('bad plan shape')"}
+{"task_id": "T050", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T060", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T061", "error": "ValueError('bad perturbed executor shape')"}
+{"task_id": "T064", "error": "ValueError('bad plan shape')"}
+{"task_id": "T067", "error": "ValueError('bad plan shape')"}
+{"task_id": "T069", "error": "ValueError('bad executor shape')"}
+{"task_id": "T073", "error": "ValueError('bad plan shape')"}
+{"task_id": "T076", "error": "ValueError('bad plan shape')"}
+{"task_id": "T071", "error": "ValueError('bad executor shape')"}
+{"task_id": "T081", "error": "ValueError('bad executor shape')"}
+{"task_id": "T084", "error": "ValueError('bad plan shape')"}
+{"task_id": "T087", "error": "ValueError('bad plan shape')"}
+{"task_id": "T093", "error": "ValueError('no JSON found in reply')"}
+{"task_id": "T095", "error": "ValueError('bad plan shape')"}

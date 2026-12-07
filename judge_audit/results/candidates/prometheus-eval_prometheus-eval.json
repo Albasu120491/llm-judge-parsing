@@ -1,0 +1,199 @@
+{
+ "repo": "prometheus-eval_prometheus-eval",
+ "n_files_flagged": 8,
+ "counts": {
+  "choice_letter": 21,
+  "json_loads": 5,
+  "except_parse": 2
+ },
+ "files": [
+  {
+   "path": "eval/transitivity.py",
+   "n_hits": 10,
+   "hits": [
+    {
+     "line": 18,
+     "kind": "json_loads",
+     "text": "return [json.loads(line) for line in file]"
+    },
+    {
+     "line": 49,
+     "kind": "choice_letter",
+     "text": "return random.choice([\"A\", \"B\"])"
+    },
+    {
+     "line": 137,
+     "kind": "choice_letter",
+     "text": "(group[\"orig_score_A\"] == score) & (group[\"chosen\"] == \"A\")"
+    },
+    {
+     "line": 140,
+     "kind": "choice_letter",
+     "text": "(group[\"orig_score_A\"] == score) & (group[\"chosen\"] == \"B\")"
+    },
+    {
+     "line": 143,
+     "kind": "choice_letter",
+     "text": "(group[\"orig_score_B\"] == score) & (group[\"chosen\"] == \"B\")"
+    },
+    {
+     "line": 146,
+     "kind": "choice_letter",
+     "text": "(group[\"orig_score_B\"] == score) & (group[\"chosen\"] == \"A\")"
+    },
+    {
+     "line": 185,
+     "kind": "choice_letter",
+     "text": "& (group[\"prometheus_score_final\"] == \"B\")"
+    },
+    {
+     "line": 190,
+     "kind": "choice_letter",
+     "text": "& (group[\"prometheus_score_final\"] == \"A\")"
+    },
+    {
+     "line": 196,
+     "kind": "choice_letter",
+     "text": "& (group[\"prometheus_score_final\"] == \"B\")"
+    },
+    {
+     "line": 201,
+     "kind": "choice_letter",
+     "text": "& (group[\"prometheus_score_final\"] == \"A\")"
+    }
+   ]
+  },
+  {
+   "path": "libs/prometheus-eval/tests/test_parser.py",
+   "n_hits": 7,
+   "hits": [
+    {
+     "line": 33,
+     "kind": "choice_letter",
+     "text": "(\"[Response B is not better. [RESULT] A\", \"relative\", \"A\"),"
+    },
+    {
+     "line": 35,
+     "kind": "choice_letter",
+     "text": "(\"Response A is better. [RESULT] A\", \"relative\", \"A\"),"
+    },
+    {
+     "line": 36,
+     "kind": "choice_letter",
+     "text": "(\"Prefer Response B. [RESULT] B\", \"relative\", \"B\"),"
+    },
+    {
+     "line": 37,
+     "kind": "choice_letter",
+     "text": "(\"Feedback: Both responses are similar... [Response B]\", \"relative\", \"B\"),"
+    },
+    {
+     "line": 38,
+     "kind": "choice_letter",
+     "text": "(\"Feedback: Both responses are clear... [Result] Response B\", \"relative\", \"B\"),"
+    },
+    {
+     "line": 44,
+     "kind": "choice_letter",
+     "text": "(\"Feedback: Both responses are clear... [RESULT: B]\", \"relative\", \"B\"),"
+    },
+    {
+     "line": 45,
+     "kind": "choice_letter",
+     "text": "(\"Feedback: Both responses are clear... [Result: B]\", \"relative\", \"B\"),"
+    }
+   ]
+  },
+  {
+   "path": "eval/benchmark/data_loader.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 58,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 61,
+     "kind": "json_loads",
+     "text": "self.records = [json.loads(line) for line in file if line.strip()]"
+    },
+    {
+     "line": 67,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    },
+    {
+     "line": 114,
+     "kind": "choice_letter",
+     "text": "chosen_label = random.choice([\"A\", \"B\"])"
+    }
+   ]
+  },
+  {
+   "path": "libs/prometheus-eval/prometheus_eval/prompts.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 51,
+     "kind": "choice_letter",
+     "text": "4. The output format should look as follows: \"Feedback: (write a feedback for criteria) [RESULT] (Either \"A\" or \"B\")\""
+    },
+    {
+     "line": 77,
+     "kind": "choice_letter",
+     "text": "4. The output format should look as follows: \"Feedback: (write a feedback for criteria) [RESULT] (Either \"A\" or \"B\")\""
+    },
+    {
+     "line": 120,
+     "kind": "choice_letter",
+     "text": "4. The output format should look as follows: \"Feedback: (write a feedback for criteria) [RESULT] (Either \"A\" or \"B\")\""
+    }
+   ]
+  },
+  {
+   "path": "eval/consistency.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 16,
+     "kind": "json_loads",
+     "text": "return [json.loads(line) for line in file]"
+    }
+   ]
+  },
+  {
+   "path": "eval/utils.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 50,
+     "kind": "json_loads",
+     "text": "return [json.loads(line) for line in file]"
+    }
+   ]
+  },
+  {
+   "path": "eval/benchmark/autoj_utils/utils_constants.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 180,
+     "kind": "json_loads",
+     "text": "s.append(json.loads(linex))"
+    }
+   ]
+  },
+  {
+   "path": "eval/llms/prometheus_utils.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 84,
+     "kind": "choice_letter",
+     "text": "for score in [\"A\", \"B\"]:"
+    }
+   ]
+  }
+ ]
+}

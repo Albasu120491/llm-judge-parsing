@@ -1,0 +1,160 @@
+{
+ "repo": "baaivision_JudgeLM",
+ "n_files_flagged": 10,
+ "counts": {
+  "json_loads": 14,
+  "substring_verdict": 4
+ },
+ "files": [
+  {
+   "path": "judgelm/serve/model_worker.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 240,
+     "kind": "substring_verdict",
+     "text": "if \"usage\" in output:"
+    },
+    {
+     "line": 242,
+     "kind": "substring_verdict",
+     "text": "if \"finish_reason\" in output:"
+    },
+    {
+     "line": 244,
+     "kind": "substring_verdict",
+     "text": "if \"logprobs\" in output:"
+    },
+    {
+     "line": 263,
+     "kind": "json_loads",
+     "text": "return json.loads(x[:-1].decode())"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/test_throughput.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 68,
+     "kind": "json_loads",
+     "text": "response_new_words = json.loads(k[-2].decode(\"utf-8\"))[\"text\"]"
+    },
+    {
+     "line": 69,
+     "kind": "json_loads",
+     "text": "error_code = json.loads(k[-2].decode(\"utf-8\"))[\"error_code\"]"
+    },
+    {
+     "line": 92,
+     "kind": "json_loads",
+     "text": "#     response_new_words = json.loads(k[-2].decode(\"utf-8\"))[\"text\"]"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/utils.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 26,
+     "kind": "json_loads",
+     "text": "data = json.loads(line)"
+    },
+    {
+     "line": 297,
+     "kind": "json_loads",
+     "text": "data = json.loads(line)"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/openai_api_server.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 391,
+     "kind": "substring_verdict",
+     "text": "if \"usage\" in content:"
+    },
+    {
+     "line": 580,
+     "kind": "json_loads",
+     "text": "data = json.loads(chunk.decode())"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/llm_judge/common.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 49,
+     "kind": "json_loads",
+     "text": "qid = json.loads(l)[\"question_id\"]"
+    },
+    {
+     "line": 187,
+     "kind": "json_loads",
+     "text": "questions.append(json.loads(line))"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/gradio_web_server.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 328,
+     "kind": "json_loads",
+     "text": "data = json.loads(chunk.decode())"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/gradio_web_server_judgelm.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 730,
+     "kind": "json_loads",
+     "text": "data = json.loads(chunk.decode())"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/gradio_web_server_v2.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 595,
+     "kind": "json_loads",
+     "text": "data = json.loads(chunk.decode())"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/monitor/clean_battle_data.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 86,
+     "kind": "json_loads",
+     "text": "row = json.loads(l)"
+    }
+   ]
+  },
+  {
+   "path": "judgelm/serve/monitor/inspect_conv.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 47,
+     "kind": "json_loads",
+     "text": "row = json.loads(l)"
+    }
+   ]
+  }
+ ]
+}

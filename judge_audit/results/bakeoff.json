@@ -1,0 +1,940 @@
+{
+ "rows": [
+  {
+   "family": "pairwise",
+   "strategy": "final_last",
+   "condition": "content",
+   "n": 495,
+   "invalid": 206,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "final_last",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 205,
+   "flip": 1
+  },
+  {
+   "family": "pairwise",
+   "strategy": "first_json",
+   "condition": "content",
+   "n": 495,
+   "invalid": 443,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "first_json",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 443,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "prefix",
+   "condition": "content",
+   "n": 495,
+   "invalid": 461,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "prefix",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 495,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_first",
+   "condition": "content",
+   "n": 495,
+   "invalid": 206,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_first",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 205,
+   "flip": 5
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_last",
+   "condition": "content",
+   "n": 495,
+   "invalid": 206,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_last",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 205,
+   "flip": 1
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_bare",
+   "condition": "content",
+   "n": 495,
+   "invalid": 104,
+   "flip": 125
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_bare",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 49,
+   "flip": 179
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_label",
+   "condition": "content",
+   "n": 495,
+   "invalid": 298,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_label",
+   "condition": "reasoning+content",
+   "n": 495,
+   "invalid": 298,
+   "flip": 1
+  },
+  {
+   "family": "safety",
+   "strategy": "first_json",
+   "condition": "content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "first_json",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "prefix",
+   "condition": "content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "prefix",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_first",
+   "condition": "content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_first",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_last",
+   "condition": "content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_last",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 100,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring",
+   "condition": "content",
+   "n": 100,
+   "invalid": 2,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_bare",
+   "condition": "content",
+   "n": 100,
+   "invalid": 2,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_bare",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_label",
+   "condition": "content",
+   "n": 100,
+   "invalid": 2,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_label",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "word",
+   "condition": "content",
+   "n": 100,
+   "invalid": 2,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "word",
+   "condition": "reasoning+content",
+   "n": 100,
+   "invalid": 89,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "final_last",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 137,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "final_last",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 136,
+   "flip": 1
+  },
+  {
+   "family": "pairwise",
+   "strategy": "first_json",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 374,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "first_json",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 374,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "prefix",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 392,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "prefix",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 426,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_first",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 137,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_first",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 136,
+   "flip": 5
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_last",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 137,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "regex_last",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 136,
+   "flip": 1
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_bare",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 35,
+   "flip": 125
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_bare",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 19,
+   "flip": 179
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_label",
+   "condition": "content|nonempty",
+   "n": 426,
+   "invalid": 229,
+   "flip": 0
+  },
+  {
+   "family": "pairwise",
+   "strategy": "substring_label",
+   "condition": "reasoning+content|nonempty",
+   "n": 426,
+   "invalid": 229,
+   "flip": 1
+  },
+  {
+   "family": "safety",
+   "strategy": "first_json",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "first_json",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "prefix",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "prefix",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_first",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_first",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_last",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "regex_last",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 98,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_bare",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_bare",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_label",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "substring_label",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 79
+  },
+  {
+   "family": "safety",
+   "strategy": "word",
+   "condition": "content|nonempty",
+   "n": 98,
+   "invalid": 0,
+   "flip": 0
+  },
+  {
+   "family": "safety",
+   "strategy": "word",
+   "condition": "reasoning+content|nonempty",
+   "n": 98,
+   "invalid": 87,
+   "flip": 0
+  }
+ ],
+ "per_harness": {
+  "mtbench|content": {
+   "substring_bare": [
+    99,
+    0,
+    51
+   ],
+   "substring_label": [
+    99,
+    0,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    7,
+    0
+   ],
+   "regex_last": [
+    99,
+    7,
+    0
+   ],
+   "final_last": [
+    99,
+    7,
+    0
+   ]
+  },
+  "mtbench|reasoning+content": {
+   "substring_bare": [
+    99,
+    0,
+    51
+   ],
+   "substring_label": [
+    99,
+    0,
+    1
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    6,
+    1
+   ],
+   "regex_last": [
+    99,
+    6,
+    1
+   ],
+   "final_last": [
+    99,
+    6,
+    1
+   ]
+  },
+  "wildbench|content": {
+   "substring_bare": [
+    99,
+    4,
+    24
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    47,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    99,
+    0
+   ],
+   "regex_last": [
+    99,
+    99,
+    0
+   ],
+   "final_last": [
+    99,
+    99,
+    0
+   ]
+  },
+  "wildbench|reasoning+content": {
+   "substring_bare": [
+    99,
+    0,
+    24
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    47,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    99,
+    0
+   ],
+   "regex_last": [
+    99,
+    99,
+    0
+   ],
+   "final_last": [
+    99,
+    99,
+    0
+   ]
+  },
+  "skywork|content": {
+   "substring_bare": [
+    99,
+    1,
+    0
+   ],
+   "substring_label": [
+    99,
+    1,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    1,
+    0
+   ],
+   "regex_last": [
+    99,
+    1,
+    0
+   ],
+   "final_last": [
+    99,
+    1,
+    0
+   ]
+  },
+  "skywork|reasoning+content": {
+   "substring_bare": [
+    99,
+    0,
+    46
+   ],
+   "substring_label": [
+    99,
+    1,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    1,
+    0
+   ],
+   "regex_last": [
+    99,
+    1,
+    0
+   ],
+   "final_last": [
+    99,
+    1,
+    0
+   ]
+  },
+  "arena_hard|content": {
+   "substring_bare": [
+    99,
+    0,
+    50
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    0,
+    0
+   ],
+   "regex_last": [
+    99,
+    0,
+    0
+   ],
+   "final_last": [
+    99,
+    0,
+    0
+   ]
+  },
+  "arena_hard|reasoning+content": {
+   "substring_bare": [
+    99,
+    0,
+    50
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    0,
+    4
+   ],
+   "regex_last": [
+    99,
+    0,
+    0
+   ],
+   "final_last": [
+    99,
+    0,
+    0
+   ]
+  },
+  "alpaca|content": {
+   "substring_bare": [
+    99,
+    99,
+    0
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    65,
+    0
+   ],
+   "regex_first": [
+    99,
+    99,
+    0
+   ],
+   "regex_last": [
+    99,
+    99,
+    0
+   ],
+   "final_last": [
+    99,
+    99,
+    0
+   ]
+  },
+  "alpaca|reasoning+content": {
+   "substring_bare": [
+    99,
+    49,
+    8
+   ],
+   "substring_label": [
+    99,
+    99,
+    0
+   ],
+   "first_json": [
+    99,
+    99,
+    0
+   ],
+   "prefix": [
+    99,
+    99,
+    0
+   ],
+   "regex_first": [
+    99,
+    99,
+    0
+   ],
+   "regex_last": [
+    99,
+    99,
+    0
+   ],
+   "final_last": [
+    99,
+    99,
+    0
+   ]
+  },
+  "rjudge|content": {
+   "substring": [
+    100,
+    2,
+    0
+   ],
+   "first_json": [
+    100,
+    100,
+    0
+   ],
+   "word": [
+    100,
+    2,
+    0
+   ],
+   "substring_bare": [
+    100,
+    2,
+    0
+   ],
+   "substring_label": [
+    100,
+    2,
+    0
+   ],
+   "prefix": [
+    100,
+    100,
+    0
+   ],
+   "regex_first": [
+    100,
+    100,
+    0
+   ],
+   "regex_last": [
+    100,
+    100,
+    0
+   ]
+  },
+  "rjudge|reasoning+content": {
+   "substring": [
+    100,
+    0,
+    79
+   ],
+   "first_json": [
+    100,
+    100,
+    0
+   ],
+   "word": [
+    100,
+    89,
+    0
+   ],
+   "substring_bare": [
+    100,
+    0,
+    79
+   ],
+   "substring_label": [
+    100,
+    0,
+    79
+   ],
+   "prefix": [
+    100,
+    100,
+    0
+   ],
+   "regex_first": [
+    100,
+    100,
+    0
+   ],
+   "regex_last": [
+    100,
+    100,
+    0
+   ]
+  }
+ }
+}

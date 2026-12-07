@@ -1,0 +1,72 @@
+{
+ "repo": "tatsu-lab_alpaca_eval",
+ "n_files_flagged": 4,
+ "counts": {
+  "substring_verdict": 1,
+  "regex_extract": 1,
+  "json_loads": 3,
+  "prefix": 1,
+  "except_parse": 1
+ },
+ "files": [
+  {
+   "path": "src/alpaca_eval/completion_parsers.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 179,
+     "kind": "substring_verdict",
+     "text": "if \"```json\" in completion:"
+    },
+    {
+     "line": 180,
+     "kind": "regex_extract",
+     "text": "completion = re.search(r\"```json(.*?)```\", completion, re.DOTALL).group(1)"
+    },
+    {
+     "line": 182,
+     "kind": "json_loads",
+     "text": "json_loaded = json.loads(completion)"
+    },
+    {
+     "line": 185,
+     "kind": "json_loads",
+     "text": "return [d[annotation_key] if annotation_key is not None else d for d in json.loads(completion)]"
+    }
+   ]
+  },
+  {
+   "path": "src/alpaca_eval/decoders/bedrock_anthropic.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 111,
+     "kind": "json_loads",
+     "text": "response = json.loads(response.get(\"body\").read()).get(\"completion\")"
+    }
+   ]
+  },
+  {
+   "path": "src/alpaca_eval/decoders/openai.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 303,
+     "kind": "prefix",
+     "text": "not_chatml = (\"instruct\" in model) or (\"gpt-3\" in model and \"turbo\" not in model) or (model.startswith(\"text-\"))"
+    }
+   ]
+  },
+  {
+   "path": "src/alpaca_eval/decoders/jinachat.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 73,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, requests.exceptions.HTTPError) as e:"
+    }
+   ]
+  }
+ ]
+}

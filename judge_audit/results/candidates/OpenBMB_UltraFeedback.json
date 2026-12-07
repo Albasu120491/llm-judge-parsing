@@ -1,0 +1,49 @@
+{
+ "repo": "OpenBMB_UltraFeedback",
+ "n_files_flagged": 3,
+ "counts": {
+  "except_parse": 1,
+  "json_loads_whole": 2,
+  "substring_verdict": 1
+ },
+ "files": [
+  {
+   "path": "src/data_annotation/fix_overall_score_issue.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 94,
+     "kind": "substring_verdict",
+     "text": "if \"/\" in response:"
+    },
+    {
+     "line": 96,
+     "kind": "json_loads_whole",
+     "text": "score = float(eval(response.strip()))"
+    }
+   ]
+  },
+  {
+   "path": "src/data_annotation/annotate_preference.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 41,
+     "kind": "except_parse",
+     "text": "except ValueError as e: # TODO: bug process when the response does not follow the format"
+    }
+   ]
+  },
+  {
+   "path": "src/data_annotation/annotate_critique.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 79,
+     "kind": "json_loads_whole",
+     "text": "# critique, score = response[0].strip(), float(eval(response[1].split(\".\")[0].strip()))"
+    }
+   ]
+  }
+ ]
+}

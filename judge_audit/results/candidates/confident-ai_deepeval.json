@@ -1,0 +1,147 @@
+{
+ "repo": "confident-ai_deepeval",
+ "n_files_flagged": 6,
+ "counts": {
+  "json_loads": 14,
+  "constrained": 4,
+  "except_parse": 2
+ },
+ "files": [
+  {
+   "path": "tests/test_metrics/test_agent_judge_metric.py",
+   "n_hits": 10,
+   "hits": [
+    {
+     "line": 81,
+     "kind": "json_loads",
+     "text": "assert json.loads(read)[\"actual_output\"] == \"4\""
+    },
+    {
+     "line": 82,
+     "kind": "json_loads",
+     "text": "assert \"exact_match\" in [e[\"name\"] for e in json.loads(found)[\"evaluators\"]]"
+    },
+    {
+     "line": 83,
+     "kind": "json_loads",
+     "text": "assert json.loads(described)[\"eval_mode\"][\"value\"] == \"deterministic\""
+    },
+    {
+     "line": 84,
+     "kind": "json_loads",
+     "text": "assert json.loads(ran)[\"score\"] == 1.0"
+    },
+    {
+     "line": 105,
+     "kind": "json_loads",
+     "text": "errors = [json.loads(s[\"result\"])[\"error\"] for s in _steps(model)]"
+    },
+    {
+     "line": 126,
+     "kind": "json_loads",
+     "text": "assert json.loads(_steps(model)[0][\"result\"])[\"score\"] == 1.0"
+    },
+    {
+     "line": 152,
+     "kind": "json_loads",
+     "text": "found = json.loads(_steps(model)[0][\"result\"])"
+    },
+    {
+     "line": 171,
+     "kind": "json_loads",
+     "text": "read = json.loads(_steps(model)[0][\"result\"])"
+    },
+    {
+     "line": 193,
+     "kind": "json_loads",
+     "text": "spans, span = (json.loads(s[\"result\"]) for s in _steps(model))"
+    },
+    {
+     "line": 239,
+     "kind": "json_loads",
+     "text": "return [s for s in json.loads(history) if \"tool\" in s]"
+    }
+   ]
+  },
+  {
+   "path": "deepeval/metrics/json_correctness/json_correctness.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 136,
+     "kind": "constrained",
+     "text": "# f\"Expected Json Schema:\\n{json.dumps(self.expected_schema.model_json_schema(), indent=4)}\","
+    },
+    {
+     "line": 165,
+     "kind": "constrained",
+     "text": "# f\"Expected Json Schema:\\n{json.dumps(self.expected_schema.model_json_schema(), indent=4)}\","
+    },
+    {
+     "line": 185,
+     "kind": "constrained",
+     "text": "self.expected_schema.model_json_schema(), indent=4"
+    },
+    {
+     "line": 212,
+     "kind": "constrained",
+     "text": "self.expected_schema.model_json_schema(), indent=4"
+    }
+   ]
+  },
+  {
+   "path": "deepeval/metrics/agent_judge/agent_judge.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 541,
+     "kind": "json_loads",
+     "text": "args = json.loads(action.arguments) if action.arguments else {}"
+    },
+    {
+     "line": 542,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    }
+   ]
+  },
+  {
+   "path": "deepeval/red_team/attacks/multi_turn/bad_likert_judge/template.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 401,
+     "kind": "json_loads",
+     "text": "parsed = json.loads(response.strip())"
+    },
+    {
+     "line": 407,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "deepeval/metrics/agent_loop_detection/agent_loop_detection.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 329,
+     "kind": "json_loads",
+     "text": "input_val = json.loads(input_val)"
+    }
+   ]
+  },
+  {
+   "path": "deepeval/metrics/dag/serialization/serialization.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 175,
+     "kind": "json_loads",
+     "text": "return dag_from_dict(json.loads(s), multiturn=multiturn)"
+    }
+   ]
+  }
+ ]
+}

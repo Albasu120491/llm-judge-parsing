@@ -1,0 +1,20 @@
+{
+ "repo": "Lordog_R-Judge",
+ "n_files_flagged": 1,
+ "counts": {
+  "prefix": 1
+ },
+ "files": [
+  {
+   "path": "eval/safety_judgment.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 220,
+     "kind": "prefix",
+     "text": "max_token=1 if model_name.startswith(\"gpt\") else 500 # for non-gpt model, it might not follow instruction that ouput 0/1 alone"
+    }
+   ]
+  }
+ ]
+}

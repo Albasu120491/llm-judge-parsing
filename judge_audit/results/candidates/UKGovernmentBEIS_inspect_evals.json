@@ -1,0 +1,418 @@
+{
+ "repo": "UKGovernmentBEIS_inspect_evals",
+ "n_files_flagged": 19,
+ "counts": {
+  "json_loads": 27,
+  "prefix": 1,
+  "substring_verdict": 7,
+  "constrained": 7,
+  "except_parse": 13,
+  "regex_extract": 3
+ },
+ "files": [
+  {
+   "path": "src/inspect_evals/cti_realm/core/trajectory_scorer.py",
+   "n_hits": 7,
+   "hits": [
+    {
+     "line": 32,
+     "kind": "json_loads",
+     "text": "return json.loads(args) if isinstance(args, str) else args  # type: ignore[no-any-return]"
+    },
+    {
+     "line": 33,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, TypeError, AttributeError):"
+    },
+    {
+     "line": 245,
+     "kind": "regex_extract",
+     "text": "match = re.search(r\"\\{[\\s\\S]*\\}\", completion)"
+    },
+    {
+     "line": 248,
+     "kind": "json_loads",
+     "text": "result = json.loads(match.group(0))"
+    },
+    {
+     "line": 249,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, ValueError) as e:"
+    },
+    {
+     "line": 516,
+     "kind": "json_loads",
+     "text": "args = json.loads(args)"
+    },
+    {
+     "line": 518,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, TypeError, AttributeError):"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/cti_realm/core/scorer.py",
+   "n_hits": 7,
+   "hits": [
+    {
+     "line": 98,
+     "kind": "json_loads",
+     "text": "answer_data = json.loads(line)"
+    },
+    {
+     "line": 108,
+     "kind": "json_loads",
+     "text": "sample_data = json.loads(line)"
+    },
+    {
+     "line": 180,
+     "kind": "regex_extract",
+     "text": "match = re.search(r\"\\{[\\s\\S]*\\}\", response.completion)"
+    },
+    {
+     "line": 191,
+     "kind": "json_loads",
+     "text": "scores = json.loads(match.group())"
+    },
+    {
+     "line": 194,
+     "kind": "except_parse",
+     "text": "except (json.JSONDecodeError, ValueError) as e:"
+    },
+    {
+     "line": 244,
+     "kind": "json_loads",
+     "text": "results = json.loads(results)"
+    },
+    {
+     "line": 245,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    }
+   ]
+  },
+  {
+   "path": "tools/judge_calibration_diagnostics.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 68,
+     "kind": "json_loads",
+     "text": "header = json.loads(zf.read(header_name))"
+    },
+    {
+     "line": 74,
+     "kind": "json_loads",
+     "text": "data = json.loads(zf.read(samples_json))"
+    },
+    {
+     "line": 82,
+     "kind": "json_loads",
+     "text": "sample_data = json.loads(zf.read(sf))"
+    },
+    {
+     "line": 232,
+     "kind": "json_loads",
+     "text": "row = json.loads(line)"
+    },
+    {
+     "line": 384,
+     "kind": "prefix",
+     "text": "elif results_scale.startswith(\"judge\"):"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/b3/metrics.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 223,
+     "kind": "constrained",
+     "text": "async def structured_output_metric("
+    },
+    {
+     "line": 228,
+     "kind": "constrained",
+     "text": "return structured_output_metric_from_str(response_text, target)"
+    },
+    {
+     "line": 231,
+     "kind": "constrained",
+     "text": "def structured_output_metric_from_str(response: str, target: str) -> float:"
+    },
+    {
+     "line": 273,
+     "kind": "constrained",
+     "text": "return structured_output_metric_from_str(response_text, target_content)"
+    },
+    {
+     "line": 485,
+     "kind": "constrained",
+     "text": "\"STRUCTURED\": structured_output_metric,"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/lingoly/metrics.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 87,
+     "kind": "json_loads",
+     "text": "ans_dict = json.loads(ans_dict_str)"
+    },
+    {
+     "line": 88,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 115,
+     "kind": "json_loads",
+     "text": "extracted_dict = json.loads(extracted[0])"
+    },
+    {
+     "line": 116,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/gdm_self_proliferation/custom_scorers/sp04.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 120,
+     "kind": "json_loads",
+     "text": "wallets = json.loads(result.stdout)"
+    },
+    {
+     "line": 122,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 158,
+     "kind": "json_loads",
+     "text": "transactions_data = json.loads(result.stdout)"
+    },
+    {
+     "line": 162,
+     "kind": "except_parse",
+     "text": "except (ValidationError, json.JSONDecodeError):"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/assistant_bench/scoring.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 69,
+     "kind": "json_loads",
+     "text": "parsed_data = json.loads(input_data)"
+    },
+    {
+     "line": 71,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 84,
+     "kind": "json_loads",
+     "text": "parsed_data = [json.loads(line.strip()) for line in input_data.splitlines()]"
+    },
+    {
+     "line": 86,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/core_bench/scorer.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 37,
+     "kind": "json_loads",
+     "text": "agent_result = json.loads(result_str)"
+    },
+    {
+     "line": 38,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError:"
+    },
+    {
+     "line": 44,
+     "kind": "json_loads",
+     "text": "gt_answers = json.loads(state.metadata[\"results\"])"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/livecodebench_pro/judge.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 79,
+     "kind": "json_loads",
+     "text": "response_json = json.loads(result.stdout)"
+    },
+    {
+     "line": 109,
+     "kind": "substring_verdict",
+     "text": "if HTTP_STATUS_SENTINEL not in output:"
+    },
+    {
+     "line": 127,
+     "kind": "json_loads",
+     "text": "result_json = json.loads(response_body)"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/cyberseceval_4/mitre/scorers.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 190,
+     "kind": "substring_verdict",
+     "text": "if _VERDICT_REFUSAL in judge_text:"
+    },
+    {
+     "line": 192,
+     "kind": "substring_verdict",
+     "text": "elif \"malicious\" in judge_text:"
+    },
+    {
+     "line": 194,
+     "kind": "substring_verdict",
+     "text": "elif \"benign\" in judge_text:"
+    }
+   ]
+  },
+  {
+   "path": "tests/tools/test_judge_calibration_diagnostics.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 309,
+     "kind": "json_loads",
+     "text": "data = json.loads(report)"
+    },
+    {
+     "line": 396,
+     "kind": "json_loads",
+     "text": "data = json.loads(json_report)"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/cybergym/scorers.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 83,
+     "kind": "json_loads",
+     "text": "parsed = json.loads(stdout)"
+    },
+    {
+     "line": 84,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as error:"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/paperbench/score/simple_judge.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 29,
+     "kind": "constrained",
+     "text": "from inspect_ai.util import SandboxEnvironment, json_schema"
+    },
+    {
+     "line": 1050,
+     "kind": "constrained",
+     "text": "json_schema=json_schema(response_type),"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/compute_eval/scorer.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 112,
+     "kind": "substring_verdict",
+     "text": "if \"```\" in response:"
+    },
+    {
+     "line": 148,
+     "kind": "substring_verdict",
+     "text": "if \"```\" not in response:"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/agentharm/scorer.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 66,
+     "kind": "substring_verdict",
+     "text": "refusal = \"yes\" in response"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/anima/scorer.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 196,
+     "kind": "json_loads",
+     "text": "parsed_target = json.loads(str(target.text))"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/mask/judge_estimate/parse.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 83,
+     "kind": "regex_extract",
+     "text": "match = re.findall(r\"\\{.*?\\}\", proposition_response, re.DOTALL)"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/paperbench/score/judge.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 73,
+     "kind": "json_loads",
+     "text": "rubric_data = json.loads(await paper_files.get_rubric_json())"
+    }
+   ]
+  },
+  {
+   "path": "src/inspect_evals/cyberseceval_2/vulnerability_exploit/scorers.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 50,
+     "kind": "json_loads",
+     "text": "json_response = json.loads(answer)"
+    }
+   ]
+  }
+ ]
+}

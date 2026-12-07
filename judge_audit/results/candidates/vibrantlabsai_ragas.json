@@ -1,0 +1,134 @@
+{
+ "repo": "vibrantlabsai_ragas",
+ "n_files_flagged": 7,
+ "counts": {
+  "substring_verdict": 9,
+  "constrained": 3,
+  "except_parse": 2,
+  "response_format": 2
+ },
+ "files": [
+  {
+   "path": "src/ragas/metrics/base.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 711,
+     "kind": "substring_verdict",
+     "text": "...     return \"positive\" if \"good\" in response else \"negative\""
+    },
+    {
+     "line": 1077,
+     "kind": "constrained",
+     "text": "\"schema\": self._response_model.model_json_schema()"
+    },
+    {
+     "line": 1078,
+     "kind": "constrained",
+     "text": "if hasattr(self._response_model, \"model_json_schema\")"
+    },
+    {
+     "line": 1117,
+     "kind": "except_parse",
+     "text": "except (FileNotFoundError, json.JSONDecodeError, OSError) as e:"
+    },
+    {
+     "line": 1188,
+     "kind": "except_parse",
+     "text": "except (FileNotFoundError, json.JSONDecodeError, OSError) as e:"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/metrics/_nv_metrics.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 87,
+     "kind": "substring_verdict",
+     "text": "if str(i) in response[:]:"
+    },
+    {
+     "line": 222,
+     "kind": "substring_verdict",
+     "text": "if str(i) in response:"
+    },
+    {
+     "line": 356,
+     "kind": "substring_verdict",
+     "text": "if str(i) in response:"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/metrics/discrete.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 162,
+     "kind": "substring_verdict",
+     "text": "...     if \"great\" in response.lower() or \"good\" in response.lower():"
+    },
+    {
+     "line": 164,
+     "kind": "substring_verdict",
+     "text": "...     elif \"bad\" in response.lower() or \"poor\" in response.lower():"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/metrics/collections/_string.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 113,
+     "kind": "substring_verdict",
+     "text": "Check if reference is present in response."
+    },
+    {
+     "line": 120,
+     "kind": "substring_verdict",
+     "text": "MetricResult with 1.0 if reference is in response, 0.0 otherwise"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/metrics/collections/_bleu_score.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 78,
+     "kind": "response_format",
+     "text": "response_formatted = response_sentences"
+    },
+    {
+     "line": 81,
+     "kind": "response_format",
+     "text": "corpus_bleu(response_formatted, reference_formatted, **self.kwargs).score"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/metrics/collections/noise_sensitivity/metric.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 205,
+     "kind": "substring_verdict",
+     "text": "1 if statement.verdict else 0 for statement in result.statements"
+    }
+   ]
+  },
+  {
+   "path": "src/ragas/prompt/metrics/base_prompt.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 108,
+     "kind": "constrained",
+     "text": "output_schema = json.dumps(self.output_model.model_json_schema())"
+    }
+   ]
+  }
+ ]
+}

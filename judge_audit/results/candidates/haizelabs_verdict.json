@@ -1,0 +1,32 @@
+{
+ "repo": "haizelabs_verdict",
+ "n_files_flagged": 2,
+ "counts": {
+  "prefix": 1,
+  "choice_letter": 1
+ },
+ "files": [
+  {
+   "path": "verdict/prompt.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 238,
+     "kind": "prefix",
+     "text": "if key not in format_kwargs and not key.startswith(\"__\"):"
+    }
+   ]
+  },
+  {
+   "path": "verdict/common/judge.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 43,
+     "kind": "choice_letter",
+     "text": "choice: DiscreteScale = DiscreteScale([\"A\", \"B\"])"
+    }
+   ]
+  }
+ ]
+}

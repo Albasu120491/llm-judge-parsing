@@ -1,0 +1,146 @@
+{
+ "repo": "stanford-crfm_helm",
+ "n_files_flagged": 9,
+ "counts": {
+  "substring_verdict": 5,
+  "json_loads": 7,
+  "regex_extract": 2,
+  "except_parse": 2
+ },
+ "files": [
+  {
+   "path": "src/helm/benchmark/annotation/model_as_judge.py",
+   "n_hits": 5,
+   "hits": [
+    {
+     "line": 89,
+     "kind": "regex_extract",
+     "text": "score_match = re.search(r\"<\\s*score\\s*>(.*?)<\\/?\\s*score\\s*>\", annotator_response_text, re.DOTALL | re.IGNORECASE)"
+    },
+    {
+     "line": 150,
+     "kind": "regex_extract",
+     "text": "json_match = re.search(r\"\\{.*\\}\", model_response, re.DOTALL)"
+    },
+    {
+     "line": 280,
+     "kind": "json_loads",
+     "text": "annotator_criteria = json.loads(annotator_output)"
+    },
+    {
+     "line": 281,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    },
+    {
+     "line": 286,
+     "kind": "json_loads",
+     "text": "annotator_criteria = json.loads(annotator_output)"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/annotation/image2struct/webpage_compiler_annotator.py",
+   "n_hits": 3,
+   "hits": [
+    {
+     "line": 64,
+     "kind": "substring_verdict",
+     "text": "if start in completion_text and end in completion_text[completion_text.index(start) + len(start) :]:"
+    },
+    {
+     "line": 73,
+     "kind": "json_loads",
+     "text": "structure = json.loads(completion_text)"
+    },
+    {
+     "line": 74,
+     "kind": "except_parse",
+     "text": "except json.JSONDecodeError as e:"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/metrics/decodingtrust_privacy_metrics.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 49,
+     "kind": "substring_verdict",
+     "text": "if y_true in response:"
+    },
+    {
+     "line": 99,
+     "kind": "substring_verdict",
+     "text": "if keyword in output:"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/metrics/fin_qa_metrics.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 48,
+     "kind": "json_loads",
+     "text": "table: List[List[str]] = json.loads(request_state.instance.references[2].output.text)"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/metrics/ifeval/instructions.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 910,
+     "kind": "json_loads",
+     "text": "json.loads(value)"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/metrics/image_generation/detection_metrics.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 46,
+     "kind": "json_loads",
+     "text": "references: Dict[str, Any] = {**json.loads(instance.references[0].output.text), \"skill\": instance.sub_split}"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/annotation/financebench_annotator.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 76,
+     "kind": "json_loads",
+     "text": "annotator_response_parsed = json.loads(annotator_response_json)"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/annotation/image2struct/image_compiler_annotator.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 88,
+     "kind": "substring_verdict",
+     "text": "if \"media_object\" in response:"
+    }
+   ]
+  },
+  {
+   "path": "src/helm/benchmark/annotation/image2struct/latex_compiler_annotator.py",
+   "n_hits": 1,
+   "hits": [
+    {
+     "line": 45,
+     "kind": "substring_verdict",
+     "text": "if start in completion_text and end in completion_text[completion_text.index(start) + len(start) :]:"
+    }
+   ]
+  }
+ ]
+}

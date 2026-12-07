@@ -1,0 +1,52 @@
+{
+ "repo": "open-compass_opencompass",
+ "n_files_flagged": 2,
+ "counts": {
+  "final_channel": 4,
+  "choice_letter": 2
+ },
+ "files": [
+  {
+   "path": "examples/eval_inverse_ifeval_judge_matrix.py",
+   "n_hits": 4,
+   "hits": [
+    {
+     "line": 6,
+     "kind": "final_channel",
+     "text": "from opencompass.utils.text_postprocessors import extract_non_reasoning_content"
+    },
+    {
+     "line": 55,
+     "kind": "final_channel",
+     "text": "pred_postprocessor=dict(type=extract_non_reasoning_content),"
+    },
+    {
+     "line": 69,
+     "kind": "final_channel",
+     "text": "pred_postprocessor=dict(type=extract_non_reasoning_content),"
+    },
+    {
+     "line": 127,
+     "kind": "final_channel",
+     "text": "del extract_non_reasoning_content"
+    }
+   ]
+  },
+  {
+   "path": "opencompass/openicl/icl_evaluator/icl_judge_evaluator.py",
+   "n_hits": 2,
+   "hits": [
+    {
+     "line": 310,
+     "kind": "choice_letter",
+     "text": "if choice == 'A':"
+    },
+    {
+     "line": 315,
+     "kind": "choice_letter",
+     "text": "elif choice == 'B':"
+    }
+   ]
+  }
+ ]
+}
